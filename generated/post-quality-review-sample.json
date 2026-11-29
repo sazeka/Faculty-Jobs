@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T13:52:51.778Z",
+  "generatedAt": "2026-11-29T13:47:21.696Z",
   "qualityVersion": 1,
   "sampleSize": 200,
   "instructions": "Set humanLabel to valid or invalid, add optional notes, then copy confirmed labels into data/post-quality-human-labels.json.",
@@ -928,40 +928,6 @@
       "notes": ""
     },
     {
-      "id": "3eadffa39543fbdee34d",
-      "score": 64,
-      "status": "quarantine",
-      "title": "Driver’s Education Instructor",
-      "college": "Kansas City Kansas Community College",
-      "source": "KS",
-      "url": "https://kckcc.applicantstack.com/x/detail/a2s0rr3s3fmz",
-      "reasons": [
-        {
-          "code": "source_labeled_staff_role",
-          "severity": "error",
-          "dimension": "relevance",
-          "deduction": 100,
-          "detail": "The source labels this opening as full-time staff rather than faculty."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
       "id": "16b28b57c6fbb97478f4",
       "score": 95,
       "status": "review",
@@ -1016,20 +982,20 @@
       "notes": ""
     },
     {
-      "id": "0546a0fc12baf4f09b2d",
-      "score": 97,
+      "id": "c47a65b150dc7ac9e08c",
+      "score": 95,
       "status": "review",
-      "title": "Mathematics and Science Adjunct Faculty",
-      "college": "Madisonville Community College",
+      "title": "Future Faculty position interest-CV Submissio",
+      "college": "Frontier Nursing University",
       "source": "KY",
-      "url": "https://careers.kctcs.edu/jobs/mathematics-and-science-adjunct-faculty-madisonville-kentucky-united-states",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6402b8ee-59dd-44df-9062-65b5c6f1338c&ccId=9200072699685_2&jobId=9200073667227_1&lang=en_US&source=CC2",
       "reasons": [
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "deduction": 25,
-          "detail": "Posting date 2022-11-04 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "deduction": 40,
+          "detail": "Posting date 2021-02-23 is more than 5 year(s) old with no evergreen/applicant-pool signal."
         },
         {
           "code": "missing_department",
@@ -1037,6 +1003,13 @@
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -1131,13 +1104,13 @@
       "notes": ""
     },
     {
-      "id": "3015d14287bfd0697c1f",
-      "score": 86,
+      "id": "5312c9907985ef3afaea",
+      "score": 89,
       "status": "review",
-      "title": "Charles Warren Center Fellowship — Faculty of Arts and Sciences",
+      "title": "Chair, Department of Restorative Dentistry and Biomaterials Sciences — School of Dental Medicine",
       "college": "Harvard University",
       "source": "MA",
-      "url": "https://academicpositions.harvard.edu/postings/17136",
+      "url": "https://academicpositions.harvard.edu/postings/16751",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -1145,13 +1118,6 @@
           "dimension": "relevance",
           "deduction": 30,
           "detail": "No strong academic appointment signal appears in the title or normalized metadata."
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
         },
         {
           "code": "missing_deadline",
@@ -1272,14 +1238,36 @@
       "notes": ""
     },
     {
-      "id": "0074c3fcfefa83301864",
-      "score": 100,
+      "id": "00164d593d1fd4a630c9",
+      "score": 95,
       "status": "pass",
-      "title": "Postdoctoral Scholar of Natural Science - Fixed Term",
-      "college": "Michigan State University",
+      "title": "Clinical Assistant/Associate Professor in Intraoperative Neurophysiology",
+      "college": "University of Michigan",
       "source": "MI",
-      "url": "https://careers.msu.edu/jobs/postdoctoral-scholar-fixed-term-east-lansing-michigan-united-states-27461a60-51aa-4389-bb0f-7020fe974184",
-      "reasons": [],
+      "url": "https://careers.umich.edu/job_detail/285258/clinical-assistantassociate-professor-intraoperative-neurophysiology",
+      "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
       "humanLabel": null,
       "notes": ""
     },
@@ -1675,13 +1663,13 @@
       "notes": ""
     },
     {
-      "id": "008cb8b921942682f451",
+      "id": "00ab695c55a39382788e",
       "score": 95,
       "status": "pass",
-      "title": "Adjunct Faculty, Biology-Anatomy and Physiology",
-      "college": "Mercer County Community College",
+      "title": "Assistant Teaching Professor, Korean",
+      "college": "Montclair State University",
       "source": "NJ",
-      "url": "https://www.schooljobs.com/careers/mcccedu/jobs/4074609/adjunct-faculty-biology-anatomy-and-physiology",
+      "url": "https://montclair.wd1.myworkdayjobs.com/JobOpportunities/job/Montclair-NJ/Assistant-Teaching-Professor--Specialization--Korean_R1005148?jobFamilyGroup=0c89f3515631109bdddc974975dae955",
       "reasons": [
         {
           "code": "missing_description",
@@ -1709,20 +1697,27 @@
       "notes": ""
     },
     {
-      "id": "03bbce18ce74c746cd3a",
-      "score": 98,
+      "id": "008cb8b921942682f451",
+      "score": 97,
       "status": "review",
-      "title": "Adjunct Faculty - School of Social and Behavioral Sciences, Sociology and Anthropology",
-      "college": "Stockton University",
+      "title": "Adjunct Faculty, Biology-Anatomy and Physiology",
+      "college": "Mercer County Community College",
       "source": "NJ",
-      "url": "https://employment.stockton.edu/jobs/adjunct-faculty-school-of-social-and-behavioral-sciences-sociology-and-anthropology-galloway-new-jersey-united-states",
+      "url": "https://www.schooljobs.com/careers/mcccedu/jobs/4074609/adjunct-faculty-biology-anatomy-and-physiology",
       "reasons": [
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
           "deduction": 25,
-          "detail": "Posting date 2024-09-06 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "detail": "Posting date 2023-04-30 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
         }
       ],
       "humanLabel": null,
@@ -1791,47 +1786,6 @@
       "source": "NV",
       "url": "https://nshe.wd1.myworkdayjobs.com/WNC-External/details/Instructor--Certified-Nursing-Assistant_R0154316",
       "reasons": [
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "f74d6cfc3f4b0dd80635",
-      "score": 85,
-      "status": "review",
-      "title": "Director, Faculty Practice Operations",
-      "college": "University of Nevada, Reno",
-      "source": "NV",
-      "url": "https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Director--Faculty-Practice-Operations_R0154443-1",
-      "reasons": [
-        {
-          "code": "weak_academic_evidence",
-          "severity": "warning",
-          "dimension": "relevance",
-          "deduction": 30,
-          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
-        },
         {
           "code": "missing_description",
           "severity": "info",
@@ -2115,20 +2069,20 @@
       "notes": ""
     },
     {
-      "id": "02268202d01c7af00828",
+      "id": "03fb206437fd417b9777",
       "score": 96,
       "status": "review",
-      "title": "Adjunct Baking & Pastry Instructor",
-      "college": "Northampton County Area Community College",
+      "title": "Adjunct Faculty, Psychology",
+      "college": "La Salle University",
       "source": "PA",
-      "url": "https://northampton.wd5.myworkdayjobs.com/NCC/job/Bethlehem/Adjunct-Baking---Pastry-Instructor_JR2299",
+      "url": "https://lasalle.peopleadmin.com/postings/4679",
       "reasons": [
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
           "deduction": 25,
-          "detail": "Posting date 2022-07-11 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "detail": "Posting date 2022-10-27 is more than 2 year(s) old with no evergreen/applicant-pool signal."
         },
         {
           "code": "missing_department",
@@ -2539,6 +2493,47 @@
       "notes": ""
     },
     {
+      "id": "0436804832341a4d56d1",
+      "score": 85,
+      "status": "review",
+      "title": "10-Month Limited Term Nursing Faculty",
+      "college": "Georgia College & State University",
+      "source": "USG",
+      "url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=305920&PostingSeq=1",
+      "reasons": [
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
       "id": "000ed45080f26682d9b1",
       "score": 100,
       "status": "pass",
@@ -2578,20 +2573,27 @@
       "notes": ""
     },
     {
-      "id": "01041dc441cc63925245",
-      "score": 96,
+      "id": "018eba73a19a576e307f",
+      "score": 98,
       "status": "pass",
-      "title": "Residential Faculty Operations and Data Analytics – School of Business",
-      "college": "Liberty University",
+      "title": "Academic General Faculty, Technology & Operations Management (TOM)",
+      "college": "University of Virginia's College at Wise",
       "source": "VA",
-      "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_faculty/job/Lynchburg-VA/Residential-Faculty-Operations--Supply-Chain--International-Business---School-of-Business_R0010103-1",
+      "url": "https://apply.interfolio.com/173755",
       "reasons": [
         {
-          "code": "missing_description",
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "deduction": 10,
+          "detail": "Posting date 2025-09-24 is more than 1 year(s) old with no evergreen/applicant-pool signal."
+        },
+        {
+          "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
         },
         {
           "code": "missing_deadline",
@@ -2793,20 +2795,34 @@
       "notes": ""
     },
     {
-      "id": "0346e461d68028fcfc5e",
-      "score": 99,
+      "id": "012b8ebe345a5dcef0b3",
+      "score": 95,
       "status": "pass",
-      "title": "Assistant Professor of Medicine Gastroenterologist",
-      "college": "Marshall University",
+      "title": "Adjunct - EKG Technician",
+      "college": "BridgeValley Community & Technical College",
       "source": "WV",
-      "url": "https://marshall.peopleadmin.com/postings/32186",
+      "url": "https://www.schooljobs.com/careers/bridgevalleyedu/jobs/4185805/adjunct-ekg-technician",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -3022,20 +3038,20 @@
       "notes": ""
     },
     {
-      "id": "0614ea121310aaaaf2d8",
-      "score": 99,
+      "id": "01da676655a7fde6b98f",
+      "score": 96,
       "status": "pass",
-      "title": "Associate/Full Professor (Tenure)",
-      "college": "University of Arizona",
+      "title": "Adjunct Faculty: Philosophy",
+      "college": "Yavapai College",
       "source": "AZ",
-      "url": "https://arizona.csod.com/ux/ats/careersite/4/home/requisition/27272?c=arizona",
+      "url": "https://www.schooljobs.com/careers/ycedu/jobs/5465297/adjunct-faculty-philosophy",
       "reasons": [
         {
-          "code": "missing_department",
+          "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
+          "deduction": 35,
+          "detail": "Description is missing."
         },
         {
           "code": "missing_deadline",
@@ -3330,7 +3346,7 @@
     },
     {
       "id": "00c24516e7550a270abf",
-      "score": 95,
+      "score": 99,
       "status": "pass",
       "title": "Assistant/Associate/Full Professor, Materials Science & Engineering",
       "college": "University of Florida",
@@ -3338,25 +3354,11 @@
       "url": "https://explore.jobs.ufl.edu/en-us/job/542124/assistantassociatefull-professor-materials-science-engineering",
       "reasons": [
         {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
-        {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -3478,13 +3480,13 @@
       "notes": ""
     },
     {
-      "id": "010b03cc0d26365cb005",
+      "id": "019ca33e096efaabea91",
       "score": 99,
       "status": "pass",
-      "title": "Lecturer CC, (Information and Computer Science) - Fall 2024/Spring 2025/Summer 2025",
-      "college": "Windward Community College",
+      "title": "Assistant Professor (Students with Exceptionalities)(pos#0083596)",
+      "college": "University of Hawaii at Hilo",
       "source": "HI",
-      "url": "https://www.schooljobs.com/careers/hawaiiedu/jobs/2271300/lecturer-cc-information-and-computer-science-fall-2024-spring-2025-summer-20",
+      "url": "https://www.schooljobs.com/careers/hawaiiedu/jobs/5543915/assistant-professor-students-with-exceptionalitiespos0083596",
       "reasons": [
         {
           "code": "missing_department",
@@ -3795,27 +3797,27 @@
       "notes": ""
     },
     {
-      "id": "0ff48e08675f44d7713e",
+      "id": "c60f52dff81386c3a5ff",
       "score": 97,
       "status": "review",
-      "title": "Workforce Solutions Adjunct Instructor",
-      "college": "Southcentral Kentucky Community and Technical College",
+      "title": "Adjunct Faculty",
+      "college": "Berea College",
       "source": "KY",
-      "url": "https://careers.kctcs.edu/jobs/workforce-solutions-adjunct-instructor-bowling-green-kentucky-united-states",
+      "url": "https://www.schooljobs.com/careers/berea/jobs/4564378/adjunct-faculty",
       "reasons": [
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
           "deduction": 25,
-          "detail": "Posting date 2022-11-11 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "detail": "Posting date 2024-06-30 is more than 2 year(s) old with no evergreen/applicant-pool signal."
         },
         {
-          "code": "missing_department",
+          "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -3903,27 +3905,20 @@
       "notes": ""
     },
     {
-      "id": "401cc401de924693e189",
-      "score": 85,
+      "id": "822e3b04c52611d0edf0",
+      "score": 90,
       "status": "review",
-      "title": "Anatomy & Physiology Faculty Member",
-      "college": "Holyoke Community College",
+      "title": "Visiting Assistant Professor of Academic Excellence, Bar Examination Preparation Program",
+      "college": "New England Law-Boston",
       "source": "MA",
-      "url": "https://www.schooljobs.com/careers/holyokeedu/jobs/5491694/anatomy-physiology-faculty-member",
+      "url": "https://www.nesl.edu/careers",
       "reasons": [
         {
-          "code": "weak_academic_evidence",
+          "code": "search_page_url",
           "severity": "warning",
-          "dimension": "relevance",
-          "deduction": 30,
-          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
+          "dimension": "link",
+          "deduction": 45,
+          "detail": "URL appears to be a search or careers landing page rather than a stable posting."
         },
         {
           "code": "missing_department",
@@ -4017,29 +4012,14 @@
       "notes": ""
     },
     {
-      "id": "00de7fc2ce79f7c220db",
-      "score": 99,
+      "id": "0074c3fcfefa83301864",
+      "score": 100,
       "status": "pass",
-      "title": "Computer Science Faculty",
-      "college": "Calvin University",
+      "title": "Postdoctoral Scholar of Natural Science - Fixed Term",
+      "college": "Michigan State University",
       "source": "MI",
-      "url": "https://calvin.wd5.myworkdayjobs.com/CalvinUniversityCareers/job/Grand-Rapids-Campus/Computer-Science-Faculty_R-4995",
-      "reasons": [
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
-        }
-      ],
+      "url": "https://careers.msu.edu/jobs/postdoctoral-scholar-fixed-term-east-lansing-michigan-united-states-27461a60-51aa-4389-bb0f-7020fe974184",
+      "reasons": [],
       "humanLabel": null,
       "notes": ""
     },
@@ -4405,20 +4385,20 @@
       "notes": ""
     },
     {
-      "id": "07af4c4885681941100d",
+      "id": "03bbce18ce74c746cd3a",
       "score": 98,
       "status": "review",
-      "title": "Adjunct Faculty - School of Business, Computer Information Systems",
+      "title": "Adjunct Faculty - School of Social and Behavioral Sciences, Sociology and Anthropology",
       "college": "Stockton University",
       "source": "NJ",
-      "url": "https://employment.stockton.edu/jobs/adjunct-faculty-school-of-business-computer-information-systems-galloway-new-jersey-united-states",
+      "url": "https://employment.stockton.edu/jobs/adjunct-faculty-school-of-social-and-behavioral-sciences-sociology-and-anthropology-galloway-new-jersey-united-states",
       "reasons": [
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
           "deduction": 25,
-          "detail": "Posting date 2024-09-23 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "detail": "Posting date 2024-09-06 is more than 2 year(s) old with no evergreen/applicant-pool signal."
         }
       ],
       "humanLabel": null,
@@ -4426,20 +4406,13 @@
     },
     {
       "id": "01b5a9b95ba91a4edb37",
-      "score": 95,
+      "score": 99,
       "status": "pass",
       "title": "Assistant Professor of Computer Science",
       "college": "Navajo Technical University",
       "source": "NM",
       "url": "https://navajotech.isolvedhire.com/jobs/1904722",
       "reasons": [
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -4722,13 +4695,13 @@
       "notes": ""
     },
     {
-      "id": "0067712ec35ec133f121",
+      "id": "006cec3e136994119ef4",
       "score": 99,
       "status": "pass",
-      "title": "Adjunct Faculty - HVAC",
-      "college": "Harrisburg Area Community College",
+      "title": "Adjunct Clinical Nursing Instructor",
+      "college": "Wilkes University",
       "source": "PA",
-      "url": "https://careers.hacc.edu/jobs/adjunct-faculty-hvac-harrisburg-pa-pennsylvania-united-states",
+      "url": "https://wilkesuniversitycareers.applicantpro.com/jobs/4285878",
       "reasons": [
         {
           "code": "missing_department",
@@ -4736,26 +4709,33 @@
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
       "notes": ""
     },
     {
-      "id": "03fb206437fd417b9777",
+      "id": "0b14b728a47e5340f981",
       "score": 96,
       "status": "review",
-      "title": "Adjunct Faculty, Psychology",
-      "college": "La Salle University",
+      "title": "Adjunct Instructors in Exercise Science",
+      "college": "Lebanon Valley College",
       "source": "PA",
-      "url": "https://lasalle.peopleadmin.com/postings/4679",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6864f58-380f-4d35-a085-a83ec5fb3f0b&ccId=19000101_000001&jobId=406616&source=CC2&lang=en_US",
       "reasons": [
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
           "deduction": 25,
-          "detail": "Posting date 2022-10-27 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "detail": "Posting date 2022-03-02 is more than 2 year(s) old with no evergreen/applicant-pool signal."
         },
         {
           "code": "missing_department",
@@ -5185,34 +5165,20 @@
       "notes": ""
     },
     {
-      "id": "018eba73a19a576e307f",
-      "score": 98,
+      "id": "01aa9868a1a6820d66fd",
+      "score": 99,
       "status": "pass",
-      "title": "Academic General Faculty, Technology & Operations Management (TOM)",
-      "college": "University of Virginia's College at Wise",
+      "title": "Instructor",
+      "college": "Virginia Tech",
       "source": "VA",
-      "url": "https://apply.interfolio.com/173755",
+      "url": "https://jobs.apply.vt.edu/jobs/instructor-blacksburg-virginia-united-states-694643d5-491e-4c25-bf67-42104e9c4d77",
       "reasons": [
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "deduction": 10,
-          "detail": "Posting date 2025-09-24 is more than 1 year(s) old with no evergreen/applicant-pool signal."
-        },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -5233,6 +5199,40 @@
           "dimension": "freshness",
           "deduction": 25,
           "detail": "Posting date 2024-07-03 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
+      "id": "01b5866d0c34d198b467",
+      "score": 98,
+      "status": "pass",
+      "title": "Clinical Academic Abdominal Radiologist (Assistant/Associate/Professor - Radiology)",
+      "college": "University of Vermont",
+      "source": "VT",
+      "url": "https://www.uvmjobs.com/postings/87031",
+      "reasons": [
+        {
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "deduction": 10,
+          "detail": "Posting date 2025-09-18 is more than 1 year(s) old with no evergreen/applicant-pool signal."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,

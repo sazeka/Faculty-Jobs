@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-27T13:52:51.778Z",
+  "generatedAt": "2026-11-29T13:47:21.696Z",
   "qualityVersion": 1,
-  "jobsCount": 25750,
+  "jobsCount": 25234,
   "counts": {
     "nonJob": 0,
     "nonHttps": 0,
-    "missingDesc": 3429,
+    "missingDesc": 3353,
     "placeholderTitles": 0
   },
   "percents": {
     "nonHttpsPct": 0,
-    "missingDescPct": 13.32
+    "missingDescPct": 13.29
   },
   "thresholds": {
     "maxNonJob": 0,
@@ -22,21 +22,21 @@
   },
   "averageScore": 98.43,
   "statusCounts": {
-    "pass": 24136,
-    "review": 1613,
-    "quarantine": 1
+    "pass": 23643,
+    "review": 1591,
+    "quarantine": 0
   },
   "statusPercents": {
-    "pass": 93.73,
-    "review": 6.26,
+    "pass": 93.7,
+    "review": 6.3,
     "quarantine": 0
   },
   "dimensionAverages": {
-    "relevance": 99.9,
+    "relevance": 99.91,
     "attribution": 100,
     "link": 99.98,
     "freshness": 97.76,
-    "completeness": 84.31,
+    "completeness": 84.26,
     "duplication": 100
   },
   "reasonCounts": [
@@ -44,61 +44,55 @@
       "code": "missing_department",
       "severity": "info",
       "dimension": "completeness",
-      "count": 19829
+      "count": 19553
     },
     {
       "code": "missing_deadline",
       "severity": "info",
       "dimension": "completeness",
-      "count": 16701
+      "count": 16524
     },
     {
       "code": "missing_description",
       "severity": "info",
       "dimension": "completeness",
-      "count": 3429
+      "count": 3353
     },
     {
       "code": "aging_posting_no_evergreen_signal",
       "severity": "info",
       "dimension": "freshness",
-      "count": 1578
+      "count": 1507
     },
     {
       "code": "stale_posting_no_evergreen_signal",
       "severity": "warning",
       "dimension": "freshness",
-      "count": 1519
+      "count": 1507
     },
     {
       "code": "placeholder_location",
       "severity": "info",
       "dimension": "completeness",
-      "count": 82
+      "count": 80
     },
     {
       "code": "weak_academic_evidence",
       "severity": "warning",
       "dimension": "relevance",
-      "count": 82
+      "count": 73
     },
     {
       "code": "thin_description",
       "severity": "info",
       "dimension": "completeness",
-      "count": 53
+      "count": 20
     },
     {
       "code": "search_page_url",
       "severity": "warning",
       "dimension": "link",
-      "count": 12
-    },
-    {
-      "code": "source_labeled_staff_role",
-      "severity": "error",
-      "dimension": "relevance",
-      "count": 1
+      "count": 11
     }
   ],
   "humanReview": {
@@ -110,34 +104,34 @@
   "bySource": [
     {
       "source": "TX",
-      "count": 2452,
+      "count": 2502,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 431,
+        "missingDesc": 503,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 17.58
+        "missingDescPct": 20.1
       },
-      "averageScore": 98.22,
+      "averageScore": 98.1,
       "statusCounts": {
-        "pass": 2194,
-        "review": 258,
+        "pass": 2237,
+        "review": 265,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 89.48,
-        "review": 10.52,
+        "pass": 89.41,
+        "review": 10.59,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 99.91,
+        "relevance": 99.92,
         "attribution": 100,
         "link": 100,
-        "freshness": 96.64,
-        "completeness": 83.71,
+        "freshness": 96.63,
+        "completeness": 82.54,
         "duplication": 100
       },
       "reasonCounts": [
@@ -145,31 +139,31 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 1727
+          "count": 1802
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 1520
+          "count": 1610
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 431
+          "count": 503
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "count": 251
+          "count": 258
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 124
+          "count": 126
         },
         {
           "code": "weak_academic_evidence",
@@ -181,34 +175,34 @@
     },
     {
       "source": "NY",
-      "count": 2360,
+      "count": 2332,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 648,
+        "missingDesc": 649,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 27.46
+        "missingDescPct": 27.83
       },
-      "averageScore": 97.62,
+      "averageScore": 97.63,
       "statusCounts": {
-        "pass": 2235,
+        "pass": 2207,
         "review": 125,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 94.7,
-        "review": 5.3,
+        "pass": 94.64,
+        "review": 5.36,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 99.85,
         "attribution": 100,
         "link": 99.96,
-        "freshness": 97.99,
-        "completeness": 76.34,
+        "freshness": 97.96,
+        "completeness": 76.49,
         "duplication": 100
       },
       "reasonCounts": [
@@ -216,19 +210,19 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 2168
+          "count": 2142
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 1921
+          "count": 1899
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 648
+          "count": 649
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -246,13 +240,13 @@
           "code": "placeholder_location",
           "severity": "info",
           "dimension": "completeness",
-          "count": 56
+          "count": 54
         },
         {
           "code": "thin_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 52
+          "count": 19
         },
         {
           "code": "weak_academic_evidence",
@@ -270,34 +264,34 @@
     },
     {
       "source": "NC",
-      "count": 1276,
+      "count": 1259,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 27,
+        "missingDesc": 18,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 2.12
+        "missingDescPct": 1.43
       },
-      "averageScore": 98.96,
+      "averageScore": 99,
       "statusCounts": {
-        "pass": 1145,
-        "review": 131,
+        "pass": 1135,
+        "review": 124,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 89.73,
-        "review": 10.27,
+        "pass": 90.15,
+        "review": 9.85,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 99.91,
+        "relevance": 99.9,
         "attribution": 100,
         "link": 99.96,
-        "freshness": 96.65,
-        "completeness": 91.24,
+        "freshness": 96.77,
+        "completeness": 91.5,
         "duplication": 100
       },
       "reasonCounts": [
@@ -305,31 +299,31 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 755
+          "count": 747
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 537
+          "count": 521
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "count": 126
+          "count": 119
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 93
+          "count": 90
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 27
+          "count": 18
         },
         {
           "code": "weak_academic_evidence",
@@ -347,60 +341,60 @@
     },
     {
       "source": "FL",
-      "count": 1137,
+      "count": 1118,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 174,
+        "missingDesc": 160,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 15.3
+        "missingDescPct": 14.31
       },
-      "averageScore": 98.36,
+      "averageScore": 98.38,
       "statusCounts": {
-        "pass": 1096,
-        "review": 41,
+        "pass": 1076,
+        "review": 42,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 96.39,
-        "review": 3.61,
+        "pass": 96.24,
+        "review": 3.76,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 99.92,
+        "relevance": 99.89,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.05,
-        "completeness": 82.72,
+        "freshness": 98.09,
+        "completeness": 83.09,
         "duplication": 100
       },
       "reasonCounts": [
         {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 904
-        },
-        {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 904
+          "count": 902
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 856
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 174
+          "count": 160
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 124
+          "count": 115
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -412,26 +406,26 @@
           "code": "weak_academic_evidence",
           "severity": "warning",
           "dimension": "relevance",
-          "count": 3
+          "count": 4
         }
       ]
     },
     {
       "source": "OH",
-      "count": 1102,
+      "count": 1104,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 100,
+        "missingDesc": 109,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 9.07
+        "missingDescPct": 9.87
       },
-      "averageScore": 98.66,
+      "averageScore": 98.61,
       "statusCounts": {
-        "pass": 1058,
+        "pass": 1060,
         "review": 44,
         "quarantine": 0
       },
@@ -444,8 +438,8 @@
         "relevance": 99.97,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.29,
-        "completeness": 84.87,
+        "freshness": 98.16,
+        "completeness": 84.54,
         "duplication": 100
       },
       "reasonCounts": [
@@ -453,25 +447,25 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 884
+          "count": 892
         },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 875
+          "count": 879
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 100
+          "count": 109
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 63
+          "count": 78
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -489,182 +483,99 @@
     },
     {
       "source": "IL",
-      "count": 1020,
+      "count": 957,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 65,
+        "missingDesc": 42,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 6.37
+        "missingDescPct": 4.39
       },
-      "averageScore": 98.96,
+      "averageScore": 99.08,
       "statusCounts": {
-        "pass": 989,
-        "review": 31,
+        "pass": 931,
+        "review": 26,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 96.96,
-        "review": 3.04,
-        "quarantine": 0
-      },
-      "dimensionAverages": {
-        "relevance": 99.94,
-        "attribution": 100,
-        "link": 99.96,
-        "freshness": 98.44,
-        "completeness": 88.04,
-        "duplication": 100
-      },
-      "reasonCounts": [
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 766
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 609
-        },
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "count": 88
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 65
-        },
-        {
-          "code": "stale_posting_no_evergreen_signal",
-          "severity": "warning",
-          "dimension": "freshness",
-          "count": 28
-        },
-        {
-          "code": "weak_academic_evidence",
-          "severity": "warning",
-          "dimension": "relevance",
-          "count": 2
-        },
-        {
-          "code": "search_page_url",
-          "severity": "warning",
-          "dimension": "link",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "source": "CA Private",
-      "count": 964,
-      "counts": {
-        "nonJob": 0,
-        "nonHttps": 0,
-        "missingDesc": 109,
-        "placeholderTitles": 0
-      },
-      "percents": {
-        "nonHttpsPct": 0,
-        "missingDescPct": 11.31
-      },
-      "averageScore": 98.62,
-      "statusCounts": {
-        "pass": 902,
-        "review": 62,
-        "quarantine": 0
-      },
-      "statusPercents": {
-        "pass": 93.57,
-        "review": 6.43,
-        "quarantine": 0
-      },
-      "dimensionAverages": {
-        "relevance": 99.84,
-        "attribution": 100,
-        "link": 100,
-        "freshness": 97.87,
-        "completeness": 86.27,
-        "duplication": 100
-      },
-      "reasonCounts": [
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 659
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 566
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 109
-        },
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "count": 58
-        },
-        {
-          "code": "stale_posting_no_evergreen_signal",
-          "severity": "warning",
-          "dimension": "freshness",
-          "count": 57
-        },
-        {
-          "code": "weak_academic_evidence",
-          "severity": "warning",
-          "dimension": "relevance",
-          "count": 5
-        }
-      ]
-    },
-    {
-      "source": "NJ",
-      "count": 949,
-      "counts": {
-        "nonJob": 0,
-        "nonHttps": 0,
-        "missingDesc": 158,
-        "placeholderTitles": 0
-      },
-      "percents": {
-        "nonHttpsPct": 0,
-        "missingDescPct": 16.65
-      },
-      "averageScore": 98.23,
-      "statusCounts": {
-        "pass": 878,
-        "review": 71,
-        "quarantine": 0
-      },
-      "statusPercents": {
-        "pass": 92.52,
-        "review": 7.48,
+        "pass": 97.28,
+        "review": 2.72,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
+        "link": 100,
+        "freshness": 98.41,
+        "completeness": 88.89,
+        "duplication": 100
+      },
+      "reasonCounts": [
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 716
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 558
+        },
+        {
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "count": 86
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 42
+        },
+        {
+          "code": "stale_posting_no_evergreen_signal",
+          "severity": "warning",
+          "dimension": "freshness",
+          "count": 26
+        }
+      ]
+    },
+    {
+      "source": "NJ",
+      "count": 955,
+      "counts": {
+        "nonJob": 0,
+        "nonHttps": 0,
+        "missingDesc": 177,
+        "placeholderTitles": 0
+      },
+      "percents": {
+        "nonHttpsPct": 0,
+        "missingDescPct": 18.53
+      },
+      "averageScore": 98.12,
+      "statusCounts": {
+        "pass": 873,
+        "review": 82,
+        "quarantine": 0
+      },
+      "statusPercents": {
+        "pass": 91.41,
+        "review": 8.59,
+        "quarantine": 0
+      },
+      "dimensionAverages": {
+        "relevance": 99.97,
+        "attribution": 100,
         "link": 99.95,
-        "freshness": 97.25,
-        "completeness": 82.92,
+        "freshness": 96.99,
+        "completeness": 82.2,
         "duplication": 100
       },
       "reasonCounts": [
@@ -672,31 +583,31 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 727
+          "count": 741
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 604
+          "count": 600
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 158
+          "count": 177
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 83
+          "count": 84
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "count": 70
+          "count": 80
         },
         {
           "code": "placeholder_location",
@@ -709,125 +620,48 @@
           "severity": "warning",
           "dimension": "link",
           "count": 1
-        }
-      ]
-    },
-    {
-      "source": "PA",
-      "count": 938,
-      "counts": {
-        "nonJob": 0,
-        "nonHttps": 0,
-        "missingDesc": 160,
-        "placeholderTitles": 0
-      },
-      "percents": {
-        "nonHttpsPct": 0,
-        "missingDescPct": 17.06
-      },
-      "averageScore": 97.81,
-      "statusCounts": {
-        "pass": 787,
-        "review": 151,
-        "quarantine": 0
-      },
-      "statusPercents": {
-        "pass": 83.9,
-        "review": 16.1,
-        "quarantine": 0
-      },
-      "dimensionAverages": {
-        "relevance": 99.74,
-        "attribution": 100,
-        "link": 99.95,
-        "freshness": 94.94,
-        "completeness": 81.19,
-        "duplication": 100
-      },
-      "reasonCounts": [
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 805
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 802
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 160
-        },
-        {
-          "code": "stale_posting_no_evergreen_signal",
-          "severity": "warning",
-          "dimension": "freshness",
-          "count": 142
-        },
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "count": 48
         },
         {
           "code": "weak_academic_evidence",
           "severity": "warning",
           "dimension": "relevance",
-          "count": 8
-        },
-        {
-          "code": "search_page_url",
-          "severity": "warning",
-          "dimension": "link",
           "count": 1
         }
       ]
     },
     {
-      "source": "IN",
-      "count": 729,
+      "source": "CA Private",
+      "count": 938,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 11,
+        "missingDesc": 91,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 1.51
+        "missingDescPct": 9.7
       },
-      "averageScore": 98.98,
+      "averageScore": 98.7,
       "statusCounts": {
-        "pass": 717,
-        "review": 12,
+        "pass": 877,
+        "review": 61,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 98.35,
-        "review": 1.65,
+        "pass": 93.5,
+        "review": 6.5,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 100,
+        "relevance": 99.9,
         "attribution": 100,
-        "link": 99.94,
-        "freshness": 99.28,
-        "completeness": 86.12,
+        "link": 100,
+        "freshness": 97.8,
+        "completeness": 86.91,
         "duplication": 100
       },
       "reasonCounts": [
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 682
-        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -835,61 +669,67 @@
           "count": 632
         },
         {
-          "code": "aging_posting_no_evergreen_signal",
+          "code": "missing_deadline",
           "severity": "info",
-          "dimension": "freshness",
-          "count": 25
+          "dimension": "completeness",
+          "count": 554
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 11
+          "count": 91
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "count": 11
+          "count": 58
         },
         {
-          "code": "search_page_url",
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "count": 57
+        },
+        {
+          "code": "weak_academic_evidence",
           "severity": "warning",
-          "dimension": "link",
-          "count": 1
+          "dimension": "relevance",
+          "count": 3
         }
       ]
     },
     {
-      "source": "MA",
-      "count": 712,
+      "source": "PA",
+      "count": 858,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 73,
+        "missingDesc": 130,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 10.25
+        "missingDescPct": 15.15
       },
-      "averageScore": 98.79,
+      "averageScore": 97.87,
       "statusCounts": {
-        "pass": 703,
-        "review": 9,
+        "pass": 714,
+        "review": 144,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 98.74,
-        "review": 1.26,
+        "pass": 83.22,
+        "review": 16.78,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 99.71,
+        "relevance": 99.76,
         "attribution": 100,
-        "link": 99.94,
-        "freshness": 99.64,
-        "completeness": 85.42,
+        "link": 99.95,
+        "freshness": 94.7,
+        "completeness": 81.89,
         "duplication": 100
       },
       "reasonCounts": [
@@ -897,25 +737,31 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 637
+          "count": 742
         },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 464
+          "count": 728
+        },
+        {
+          "code": "stale_posting_no_evergreen_signal",
+          "severity": "warning",
+          "dimension": "freshness",
+          "count": 136
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 73
+          "count": 130
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 23
+          "count": 44
         },
         {
           "code": "weak_academic_evidence",
@@ -928,45 +774,116 @@
           "severity": "warning",
           "dimension": "link",
           "count": 1
+        }
+      ]
+    },
+    {
+      "source": "MA",
+      "count": 734,
+      "counts": {
+        "nonJob": 0,
+        "nonHttps": 0,
+        "missingDesc": 72,
+        "placeholderTitles": 0
+      },
+      "percents": {
+        "nonHttpsPct": 0,
+        "missingDescPct": 9.81
+      },
+      "averageScore": 98.88,
+      "statusCounts": {
+        "pass": 731,
+        "review": 3,
+        "quarantine": 0
+      },
+      "statusPercents": {
+        "pass": 99.59,
+        "review": 0.41,
+        "quarantine": 0
+      },
+      "dimensionAverages": {
+        "relevance": 99.96,
+        "attribution": 100,
+        "link": 99.94,
+        "freshness": 99.65,
+        "completeness": 85.46,
+        "duplication": 100
+      },
+      "reasonCounts": [
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 656
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 487
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 72
+        },
+        {
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "count": 23
+        },
+        {
+          "code": "search_page_url",
+          "severity": "warning",
+          "dimension": "link",
+          "count": 1
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
           "count": 1
+        },
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "count": 1
         }
       ]
     },
     {
-      "source": "VA",
-      "count": 696,
+      "source": "IN",
+      "count": 716,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 83,
+        "missingDesc": 10,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 11.93
+        "missingDescPct": 1.4
       },
-      "averageScore": 98.63,
+      "averageScore": 98.91,
       "statusCounts": {
-        "pass": 694,
-        "review": 2,
+        "pass": 704,
+        "review": 12,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 99.71,
-        "review": 0.29,
+        "pass": 98.32,
+        "review": 1.68,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
-        "link": 100,
-        "freshness": 98.98,
-        "completeness": 85.37,
+        "link": 99.94,
+        "freshness": 99.27,
+        "completeness": 85.41,
         "duplication": 100
       },
       "reasonCounts": [
@@ -974,56 +891,62 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 553
+          "count": 674
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 349
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 83
+          "count": 671
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 66
+          "count": 25
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "count": 2
+          "count": 11
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 10
+        },
+        {
+          "code": "search_page_url",
+          "severity": "warning",
+          "dimension": "link",
+          "count": 1
         }
       ]
     },
     {
       "source": "WA",
-      "count": 630,
+      "count": 627,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 16,
+        "missingDesc": 15,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 2.54
+        "missingDescPct": 2.39
       },
-      "averageScore": 99.04,
+      "averageScore": 99.07,
       "statusCounts": {
-        "pass": 618,
+        "pass": 615,
         "review": 12,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 98.1,
-        "review": 1.9,
+        "pass": 98.09,
+        "review": 1.91,
         "quarantine": 0
       },
       "dimensionAverages": {
@@ -1031,7 +954,7 @@
         "attribution": 100,
         "link": 100,
         "freshness": 98.68,
-        "completeness": 90.59,
+        "completeness": 90.94,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1039,13 +962,13 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 455
+          "count": 434
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 164
+          "count": 163
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -1057,7 +980,7 @@
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 16
+          "count": 15
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -1074,35 +997,100 @@
       ]
     },
     {
-      "source": "WI",
-      "count": 576,
+      "source": "VA",
+      "count": 586,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 159,
+        "missingDesc": 66,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 27.6
+        "missingDescPct": 11.26
       },
-      "averageScore": 97.98,
+      "averageScore": 98.62,
       "statusCounts": {
-        "pass": 575,
-        "review": 1,
+        "pass": 584,
+        "review": 2,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 99.83,
-        "review": 0.17,
+        "pass": 99.66,
+        "review": 0.34,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 99.59,
-        "completeness": 76.82,
+        "freshness": 99.18,
+        "completeness": 84.79,
+        "duplication": 100
+      },
+      "reasonCounts": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 494
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 333
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 66
+        },
+        {
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "count": 43
+        },
+        {
+          "code": "stale_posting_no_evergreen_signal",
+          "severity": "warning",
+          "dimension": "freshness",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "source": "WI",
+      "count": 584,
+      "counts": {
+        "nonJob": 0,
+        "nonHttps": 0,
+        "missingDesc": 175,
+        "placeholderTitles": 0
+      },
+      "percents": {
+        "nonHttpsPct": 0,
+        "missingDescPct": 29.97
+      },
+      "averageScore": 97.87,
+      "statusCounts": {
+        "pass": 582,
+        "review": 2,
+        "quarantine": 0
+      },
+      "statusPercents": {
+        "pass": 99.66,
+        "review": 0.34,
+        "quarantine": 0
+      },
+      "dimensionAverages": {
+        "relevance": 99.95,
+        "attribution": 100,
+        "link": 100,
+        "freshness": 99.6,
+        "completeness": 75.96,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1110,19 +1098,19 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 551
+          "count": 561
         },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 503
+          "count": 511
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 159
+          "count": 175
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -1135,6 +1123,12 @@
           "severity": "warning",
           "dimension": "freshness",
           "count": 1
+        },
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "count": 1
         }
       ]
     },
@@ -1144,14 +1138,14 @@
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 99,
+        "missingDesc": 97,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 17.97
+        "missingDescPct": 17.6
       },
-      "averageScore": 98.23,
+      "averageScore": 98.25,
       "statusCounts": {
         "pass": 533,
         "review": 18,
@@ -1167,7 +1161,7 @@
         "attribution": 100,
         "link": 100,
         "freshness": 98.92,
-        "completeness": 81.67,
+        "completeness": 81.81,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1181,13 +1175,13 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 323
+          "count": 322
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 99
+          "count": 97
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -1211,7 +1205,7 @@
     },
     {
       "source": "AL",
-      "count": 546,
+      "count": 530,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
@@ -1220,25 +1214,25 @@
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 8.61
+        "missingDescPct": 8.87
       },
-      "averageScore": 98.59,
+      "averageScore": 98.57,
       "statusCounts": {
-        "pass": 425,
+        "pass": 409,
         "review": 121,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 77.84,
-        "review": 22.16,
+        "pass": 77.17,
+        "review": 22.83,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 93.77,
-        "completeness": 90.63,
+        "freshness": 93.58,
+        "completeness": 90.61,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1252,7 +1246,7 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 229
+          "count": 215
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -1275,100 +1269,35 @@
       ]
     },
     {
-      "source": "SC",
-      "count": 538,
-      "counts": {
-        "nonJob": 0,
-        "nonHttps": 0,
-        "missingDesc": 49,
-        "placeholderTitles": 0
-      },
-      "percents": {
-        "nonHttpsPct": 0,
-        "missingDescPct": 9.11
-      },
-      "averageScore": 98.4,
-      "statusCounts": {
-        "pass": 473,
-        "review": 65,
-        "quarantine": 0
-      },
-      "statusPercents": {
-        "pass": 87.92,
-        "review": 12.08,
-        "quarantine": 0
-      },
-      "dimensionAverages": {
-        "relevance": 100,
-        "attribution": 100,
-        "link": 100,
-        "freshness": 95.66,
-        "completeness": 85.98,
-        "duplication": 100
-      },
-      "reasonCounts": [
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 446
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 274
-        },
-        {
-          "code": "stale_posting_no_evergreen_signal",
-          "severity": "warning",
-          "dimension": "freshness",
-          "count": 65
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 49
-        },
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "count": 35
-        }
-      ]
-    },
-    {
       "source": "MO",
-      "count": 514,
+      "count": 511,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 60,
+        "missingDesc": 55,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 11.67
+        "missingDescPct": 10.76
       },
-      "averageScore": 98.92,
+      "averageScore": 98.95,
       "statusCounts": {
-        "pass": 497,
+        "pass": 494,
         "review": 17,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 96.69,
-        "review": 3.31,
+        "pass": 96.67,
+        "review": 3.33,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 99.91,
-        "freshness": 98.87,
-        "completeness": 86.48,
+        "freshness": 98.86,
+        "completeness": 86.8,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1376,19 +1305,19 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 482
+          "count": 480
         },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 244
+          "count": 242
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 60
+          "count": 55
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -1411,100 +1340,100 @@
       ]
     },
     {
-      "source": "MI",
-      "count": 468,
+      "source": "SC",
+      "count": 511,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 21,
+        "missingDesc": 13,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 4.49
+        "missingDescPct": 2.54
       },
-      "averageScore": 98.86,
+      "averageScore": 98.65,
       "statusCounts": {
-        "pass": 391,
-        "review": 77,
+        "pass": 445,
+        "review": 66,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 83.55,
-        "review": 16.45,
+        "pass": 87.08,
+        "review": 12.92,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 94.16,
-        "completeness": 91.7,
+        "freshness": 95.54,
+        "completeness": 88.46,
         "duplication": 100
       },
       "reasonCounts": [
         {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 236
-        },
-        {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 197
+          "count": 425
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 238
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "count": 77
+          "count": 66
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 33
+          "count": 27
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 21
+          "count": 13
         }
       ]
     },
     {
       "source": "MD",
-      "count": 465,
+      "count": 473,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 45,
+        "missingDesc": 50,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 9.68
+        "missingDescPct": 10.57
       },
-      "averageScore": 98.59,
+      "averageScore": 98.56,
       "statusCounts": {
-        "pass": 458,
+        "pass": 466,
         "review": 7,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 98.49,
-        "review": 1.51,
+        "pass": 98.52,
+        "review": 1.48,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 99.11,
-        "completeness": 84.67,
+        "freshness": 99.12,
+        "completeness": 84.29,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1512,19 +1441,19 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 431
+          "count": 439
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 249
+          "count": 258
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 45
+          "count": 50
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -1541,157 +1470,86 @@
       ]
     },
     {
-      "source": "LA",
+      "source": "MI",
       "count": 426,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 103,
+        "missingDesc": 25,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 24.18
+        "missingDescPct": 5.87
       },
-      "averageScore": 97.91,
+      "averageScore": 98.72,
       "statusCounts": {
-        "pass": 403,
-        "review": 23,
+        "pass": 348,
+        "review": 78,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 94.6,
-        "review": 5.4,
+        "pass": 81.69,
+        "review": 18.31,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.35,
-        "completeness": 78.92,
+        "freshness": 93.76,
+        "completeness": 90.5,
         "duplication": 100
       },
       "reasonCounts": [
         {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 397
-        },
-        {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 277
+          "count": 234
         },
         {
-          "code": "missing_description",
+          "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 103
+          "count": 200
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "count": 23
-        },
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "count": 10
-        },
-        {
-          "code": "thin_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "source": "KY",
-      "count": 425,
-      "counts": {
-        "nonJob": 0,
-        "nonHttps": 0,
-        "missingDesc": 77,
-        "placeholderTitles": 0
-      },
-      "percents": {
-        "nonHttpsPct": 0,
-        "missingDescPct": 18.12
-      },
-      "averageScore": 98.19,
-      "statusCounts": {
-        "pass": 402,
-        "review": 23,
-        "quarantine": 0
-      },
-      "statusPercents": {
-        "pass": 94.59,
-        "review": 5.41,
-        "quarantine": 0
-      },
-      "dimensionAverages": {
-        "relevance": 100,
-        "attribution": 100,
-        "link": 100,
-        "freshness": 98.09,
-        "completeness": 82.89,
-        "duplication": 100
-      },
-      "reasonCounts": [
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 391
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 133
+          "count": 78
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 77
-        },
-        {
-          "code": "stale_posting_no_evergreen_signal",
-          "severity": "warning",
-          "dimension": "freshness",
-          "count": 23
+          "count": 25
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 22
+          "count": 23
         }
       ]
     },
     {
       "source": "CO",
-      "count": 376,
+      "count": 382,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 28,
+        "missingDesc": 34,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 7.45
+        "missingDescPct": 8.9
       },
-      "averageScore": 98.81,
+      "averageScore": 98.75,
       "statusCounts": {
-        "pass": 376,
+        "pass": 382,
         "review": 0,
         "quarantine": 0
       },
@@ -1705,7 +1563,7 @@
         "attribution": 100,
         "link": 100,
         "freshness": 99.97,
-        "completeness": 85.94,
+        "completeness": 85.38,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1713,19 +1571,19 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 334
+          "count": 340
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 193
+          "count": 199
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 28
+          "count": 34
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -1736,35 +1594,35 @@
       ]
     },
     {
-      "source": "OK",
-      "count": 352,
+      "source": "LA",
+      "count": 378,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 31,
+        "missingDesc": 84,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 8.81
+        "missingDescPct": 22.22
       },
-      "averageScore": 98.69,
+      "averageScore": 97.95,
       "statusCounts": {
-        "pass": 311,
-        "review": 41,
+        "pass": 353,
+        "review": 25,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 88.35,
-        "review": 11.65,
+        "pass": 93.39,
+        "review": 6.61,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 95.36,
-        "completeness": 89.16,
+        "freshness": 97.95,
+        "completeness": 79.51,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1772,37 +1630,108 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 190
+          "count": 349
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 166
-        },
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "count": 61
-        },
-        {
-          "code": "stale_posting_no_evergreen_signal",
-          "severity": "warning",
-          "dimension": "freshness",
-          "count": 41
+          "count": 259
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 31
+          "count": 84
+        },
+        {
+          "code": "stale_posting_no_evergreen_signal",
+          "severity": "warning",
+          "dimension": "freshness",
+          "count": 25
+        },
+        {
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "count": 12
+        },
+        {
+          "code": "thin_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "KY",
+      "count": 366,
+      "counts": {
+        "nonJob": 0,
+        "nonHttps": 0,
+        "missingDesc": 66,
+        "placeholderTitles": 0
+      },
+      "percents": {
+        "nonHttpsPct": 0,
+        "missingDescPct": 18.03
+      },
+      "averageScore": 98.32,
+      "statusCounts": {
+        "pass": 363,
+        "review": 3,
+        "quarantine": 0
+      },
+      "statusPercents": {
+        "pass": 99.18,
+        "review": 0.82,
+        "quarantine": 0
+      },
+      "dimensionAverages": {
+        "relevance": 100,
+        "attribution": 100,
+        "link": 100,
+        "freshness": 99.56,
+        "completeness": 82.87,
+        "duplication": 100
+      },
+      "reasonCounts": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 335
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 122
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 66
+        },
+        {
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "count": 7
+        },
+        {
+          "code": "stale_posting_no_evergreen_signal",
+          "severity": "warning",
+          "dimension": "freshness",
+          "count": 3
         }
       ]
     },
     {
       "source": "TN",
-      "count": 343,
+      "count": 341,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
@@ -1811,25 +1740,25 @@
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 0.87
+        "missingDescPct": 0.88
       },
       "averageScore": 98.97,
       "statusCounts": {
-        "pass": 340,
+        "pass": 338,
         "review": 3,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 99.13,
-        "review": 0.87,
+        "pass": 99.12,
+        "review": 0.88,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 99.91,
         "attribution": 100,
         "link": 100,
-        "freshness": 99.36,
-        "completeness": 86.56,
+        "freshness": 99.38,
+        "completeness": 86.54,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1837,7 +1766,7 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 311
+          "count": 309
         },
         {
           "code": "missing_deadline",
@@ -1849,7 +1778,7 @@
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 17
+          "count": 16
         },
         {
           "code": "missing_description",
@@ -1877,14 +1806,14 @@
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 3,
+        "missingDesc": 0,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 0.93
+        "missingDescPct": 0
       },
-      "averageScore": 99.18,
+      "averageScore": 99.21,
       "statusCounts": {
         "pass": 324,
         "review": 0,
@@ -1900,7 +1829,7 @@
         "attribution": 100,
         "link": 100,
         "freshness": 99.97,
-        "completeness": 87.25,
+        "completeness": 87.58,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1917,12 +1846,6 @@
           "count": 254
         },
         {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 3
-        },
-        {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
@@ -1931,35 +1854,35 @@
       ]
     },
     {
-      "source": "MS",
-      "count": 302,
+      "source": "OK",
+      "count": 320,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 18,
+        "missingDesc": 25,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 5.96
+        "missingDescPct": 7.81
       },
-      "averageScore": 98.79,
+      "averageScore": 98.73,
       "statusCounts": {
-        "pass": 297,
-        "review": 5,
+        "pass": 279,
+        "review": 41,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 98.34,
-        "review": 1.66,
+        "pass": 87.19,
+        "review": 12.81,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 99.9,
+        "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.97,
-        "completeness": 87.88,
+        "freshness": 95.42,
+        "completeness": 89.2,
         "duplication": 100
       },
       "reasonCounts": [
@@ -1967,13 +1890,78 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 253
+          "count": 175
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 100
+          "count": 166
+        },
+        {
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "count": 44
+        },
+        {
+          "code": "stale_posting_no_evergreen_signal",
+          "severity": "warning",
+          "dimension": "freshness",
+          "count": 41
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "source": "MS",
+      "count": 300,
+      "counts": {
+        "nonJob": 0,
+        "nonHttps": 0,
+        "missingDesc": 16,
+        "placeholderTitles": 0
+      },
+      "percents": {
+        "nonHttpsPct": 0,
+        "missingDescPct": 5.33
+      },
+      "averageScore": 98.82,
+      "statusCounts": {
+        "pass": 295,
+        "review": 5,
+        "quarantine": 0
+      },
+      "statusPercents": {
+        "pass": 98.33,
+        "review": 1.67,
+        "quarantine": 0
+      },
+      "dimensionAverages": {
+        "relevance": 99.9,
+        "attribution": 100,
+        "link": 100,
+        "freshness": 98.97,
+        "completeness": 88.13,
+        "duplication": 100
+      },
+      "reasonCounts": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 251
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 98
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -1985,7 +1973,7 @@
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 18
+          "count": 16
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -2003,34 +1991,34 @@
     },
     {
       "source": "OR",
-      "count": 298,
+      "count": 285,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 48,
+        "missingDesc": 41,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 16.11
+        "missingDescPct": 14.39
       },
-      "averageScore": 98.3,
+      "averageScore": 98.36,
       "statusCounts": {
-        "pass": 296,
+        "pass": 283,
         "review": 2,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 99.33,
-        "review": 0.67,
+        "pass": 99.3,
+        "review": 0.7,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 99.9,
+        "relevance": 99.89,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.31,
-        "completeness": 82.89,
+        "freshness": 98.23,
+        "completeness": 83.56,
         "duplication": 100
       },
       "reasonCounts": [
@@ -2038,13 +2026,13 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 254
+          "count": 241
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 176
+          "count": 168
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -2056,7 +2044,7 @@
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 48
+          "count": 41
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -2074,34 +2062,34 @@
     },
     {
       "source": "UT",
-      "count": 283,
+      "count": 280,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 18,
+        "missingDesc": 16,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 6.36
+        "missingDescPct": 5.71
       },
-      "averageScore": 98.57,
+      "averageScore": 98.63,
       "statusCounts": {
-        "pass": 251,
-        "review": 32,
+        "pass": 249,
+        "review": 31,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 88.69,
-        "review": 11.31,
+        "pass": 88.93,
+        "review": 11.07,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 99.89,
+        "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 95.71,
-        "completeness": 89.65,
+        "freshness": 95.66,
+        "completeness": 89.89,
         "duplication": 100
       },
       "reasonCounts": [
@@ -2109,7 +2097,7 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 211
+          "count": 208
         },
         {
           "code": "missing_deadline",
@@ -2133,46 +2121,40 @@
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 18
-        },
-        {
-          "code": "weak_academic_evidence",
-          "severity": "warning",
-          "dimension": "relevance",
-          "count": 1
+          "count": 16
         }
       ]
     },
     {
       "source": "AR",
-      "count": 275,
+      "count": 265,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 73,
+        "missingDesc": 54,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 26.55
+        "missingDescPct": 20.38
       },
-      "averageScore": 98.23,
+      "averageScore": 98.48,
       "statusCounts": {
-        "pass": 257,
+        "pass": 247,
         "review": 18,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 93.45,
-        "review": 6.55,
+        "pass": 93.21,
+        "review": 6.79,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 99.89,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.13,
-        "completeness": 81.8,
+        "freshness": 98.06,
+        "completeness": 84.3,
         "duplication": 100
       },
       "reasonCounts": [
@@ -2180,19 +2162,19 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 236
+          "count": 218
         },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 127
+          "count": 118
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 73
+          "count": 54
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -2216,72 +2198,7 @@
     },
     {
       "source": "HI",
-      "count": 251,
-      "counts": {
-        "nonJob": 0,
-        "nonHttps": 0,
-        "missingDesc": 12,
-        "placeholderTitles": 0
-      },
-      "percents": {
-        "nonHttpsPct": 0,
-        "missingDescPct": 4.78
-      },
-      "averageScore": 98.89,
-      "statusCounts": {
-        "pass": 236,
-        "review": 15,
-        "quarantine": 0
-      },
-      "statusPercents": {
-        "pass": 94.02,
-        "review": 5.98,
-        "quarantine": 0
-      },
-      "dimensionAverages": {
-        "relevance": 100,
-        "attribution": 100,
-        "link": 100,
-        "freshness": 98.07,
-        "completeness": 89.74,
-        "duplication": 100
-      },
-      "reasonCounts": [
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 190
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 51
-        },
-        {
-          "code": "stale_posting_no_evergreen_signal",
-          "severity": "warning",
-          "dimension": "freshness",
-          "count": 15
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 12
-        },
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "count": 11
-        }
-      ]
-    },
-    {
-      "source": "CA CC",
-      "count": 241,
+      "count": 245,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
@@ -2290,11 +2207,76 @@
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 2.49
+        "missingDescPct": 2.45
       },
-      "averageScore": 98.84,
+      "averageScore": 98.98,
       "statusCounts": {
-        "pass": 240,
+        "pass": 230,
+        "review": 15,
+        "quarantine": 0
+      },
+      "statusPercents": {
+        "pass": 93.88,
+        "review": 6.12,
+        "quarantine": 0
+      },
+      "dimensionAverages": {
+        "relevance": 100,
+        "attribution": 100,
+        "link": 100,
+        "freshness": 98.02,
+        "completeness": 90.67,
+        "duplication": 100
+      },
+      "reasonCounts": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 184
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 47
+        },
+        {
+          "code": "stale_posting_no_evergreen_signal",
+          "severity": "warning",
+          "dimension": "freshness",
+          "count": 15
+        },
+        {
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "count": 11
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "source": "CA CC",
+      "count": 242,
+      "counts": {
+        "nonJob": 0,
+        "nonHttps": 0,
+        "missingDesc": 1,
+        "placeholderTitles": 0
+      },
+      "percents": {
+        "nonHttpsPct": 0,
+        "missingDescPct": 0.41
+      },
+      "averageScore": 98.92,
+      "statusCounts": {
+        "pass": 241,
         "review": 1,
         "quarantine": 0
       },
@@ -2308,7 +2290,7 @@
         "attribution": 100,
         "link": 100,
         "freshness": 99.4,
-        "completeness": 84.83,
+        "completeness": 85.66,
         "duplication": 100
       },
       "reasonCounts": [
@@ -2316,13 +2298,13 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 241
+          "count": 242
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 207
+          "count": 203
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -2334,13 +2316,66 @@
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 6
+          "count": 1
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
           "count": 1
+        }
+      ]
+    },
+    {
+      "source": "NV",
+      "count": 241,
+      "counts": {
+        "nonJob": 0,
+        "nonHttps": 0,
+        "missingDesc": 84,
+        "placeholderTitles": 0
+      },
+      "percents": {
+        "nonHttpsPct": 0,
+        "missingDescPct": 34.85
+      },
+      "averageScore": 97.81,
+      "statusCounts": {
+        "pass": 241,
+        "review": 0,
+        "quarantine": 0
+      },
+      "statusPercents": {
+        "pass": 100,
+        "review": 0,
+        "quarantine": 0
+      },
+      "dimensionAverages": {
+        "relevance": 100,
+        "attribution": 100,
+        "link": 100,
+        "freshness": 100,
+        "completeness": 76.85,
+        "duplication": 100
+      },
+      "reasonCounts": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 192
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 144
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 84
         }
       ]
     },
@@ -2411,34 +2446,34 @@
     },
     {
       "source": "MN",
-      "count": 230,
+      "count": 226,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 34,
+        "missingDesc": 32,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 14.78
+        "missingDescPct": 14.16
       },
-      "averageScore": 97.76,
+      "averageScore": 97.68,
       "statusCounts": {
-        "pass": 214,
-        "review": 16,
+        "pass": 208,
+        "review": 18,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 93.04,
-        "review": 6.96,
+        "pass": 92.04,
+        "review": 7.96,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 98.04,
+        "relevance": 97.74,
         "attribution": 100,
         "link": 99.8,
         "freshness": 99.91,
-        "completeness": 82.78,
+        "completeness": 83.1,
         "duplication": 100
       },
       "reasonCounts": [
@@ -2446,25 +2481,25 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 219
+          "count": 215
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 116
+          "count": 110
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 34
+          "count": 32
         },
         {
           "code": "weak_academic_evidence",
           "severity": "warning",
           "dimension": "relevance",
-          "count": 15
+          "count": 17
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -2481,67 +2516,8 @@
       ]
     },
     {
-      "source": "UC",
-      "count": 222,
-      "counts": {
-        "nonJob": 0,
-        "nonHttps": 0,
-        "missingDesc": 2,
-        "placeholderTitles": 0
-      },
-      "percents": {
-        "nonHttpsPct": 0,
-        "missingDescPct": 0.9
-      },
-      "averageScore": 98.86,
-      "statusCounts": {
-        "pass": 216,
-        "review": 6,
-        "quarantine": 0
-      },
-      "statusPercents": {
-        "pass": 97.3,
-        "review": 2.7,
-        "quarantine": 0
-      },
-      "dimensionAverages": {
-        "relevance": 99.19,
-        "attribution": 100,
-        "link": 100,
-        "freshness": 100,
-        "completeness": 91.31,
-        "duplication": 100
-      },
-      "reasonCounts": [
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 185
-        },
-        {
-          "code": "weak_academic_evidence",
-          "severity": "warning",
-          "dimension": "relevance",
-          "count": 6
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 2
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 2
-        }
-      ]
-    },
-    {
       "source": "IA",
-      "count": 221,
+      "count": 219,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
@@ -2550,25 +2526,25 @@
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 0.9
+        "missingDescPct": 0.91
       },
       "averageScore": 98.68,
       "statusCounts": {
-        "pass": 204,
+        "pass": 202,
         "review": 17,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 92.31,
-        "review": 7.69,
+        "pass": 92.24,
+        "review": 7.76,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 99.86,
         "attribution": 100,
         "link": 100,
-        "freshness": 97.19,
-        "completeness": 86.92,
+        "freshness": 97.17,
+        "completeness": 86.87,
         "duplication": 100
       },
       "reasonCounts": [
@@ -2576,13 +2552,13 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 213
+          "count": 212
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 138
+          "count": 137
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -2611,80 +2587,21 @@
       ]
     },
     {
-      "source": "NV",
-      "count": 218,
-      "counts": {
-        "nonJob": 0,
-        "nonHttps": 0,
-        "missingDesc": 61,
-        "placeholderTitles": 0
-      },
-      "percents": {
-        "nonHttpsPct": 0,
-        "missingDescPct": 27.98
-      },
-      "averageScore": 98.06,
-      "statusCounts": {
-        "pass": 217,
-        "review": 1,
-        "quarantine": 0
-      },
-      "statusPercents": {
-        "pass": 99.54,
-        "review": 0.46,
-        "quarantine": 0
-      },
-      "dimensionAverages": {
-        "relevance": 99.86,
-        "attribution": 100,
-        "link": 100,
-        "freshness": 100,
-        "completeness": 79.66,
-        "duplication": 100
-      },
-      "reasonCounts": [
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 170
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 120
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 61
-        },
-        {
-          "code": "weak_academic_evidence",
-          "severity": "warning",
-          "dimension": "relevance",
-          "count": 1
-        }
-      ]
-    },
-    {
       "source": "NE",
-      "count": 208,
+      "count": 210,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 27,
+        "missingDesc": 29,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 12.98
+        "missingDescPct": 13.81
       },
-      "averageScore": 98.42,
+      "averageScore": 98.39,
       "statusCounts": {
-        "pass": 207,
+        "pass": 209,
         "review": 1,
         "quarantine": 0
       },
@@ -2697,8 +2614,8 @@
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.97,
-        "completeness": 82.86,
+        "freshness": 98.98,
+        "completeness": 82.55,
         "duplication": 100
       },
       "reasonCounts": [
@@ -2706,19 +2623,19 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 200
+          "count": 202
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 124
+          "count": 126
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 27
+          "count": 29
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -2736,87 +2653,140 @@
     },
     {
       "source": "USG",
-      "count": 203,
+      "count": 208,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 203,
+        "missingDesc": 208,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
         "missingDescPct": 100
       },
-      "averageScore": 95.06,
+      "averageScore": 95,
       "statusCounts": {
-        "pass": 203,
-        "review": 0,
+        "pass": 207,
+        "review": 1,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 100,
-        "review": 0,
+        "pass": 99.52,
+        "review": 0.48,
+        "quarantine": 0
+      },
+      "dimensionAverages": {
+        "relevance": 99.86,
+        "attribution": 100,
+        "link": 100,
+        "freshness": 100,
+        "completeness": 50.53,
+        "duplication": 100
+      },
+      "reasonCounts": [
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 208
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 208
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 197
+        },
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "source": "UC",
+      "count": 201,
+      "counts": {
+        "nonJob": 0,
+        "nonHttps": 0,
+        "missingDesc": 0,
+        "placeholderTitles": 0
+      },
+      "percents": {
+        "nonHttpsPct": 0,
+        "missingDescPct": 0
+      },
+      "averageScore": 98.97,
+      "statusCounts": {
+        "pass": 197,
+        "review": 4,
+        "quarantine": 0
+      },
+      "statusPercents": {
+        "pass": 98.01,
+        "review": 1.99,
+        "quarantine": 0
+      },
+      "dimensionAverages": {
+        "relevance": 99.4,
+        "attribution": 100,
+        "link": 100,
+        "freshness": 100,
+        "completeness": 91.69,
+        "duplication": 100
+      },
+      "reasonCounts": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 167
+        },
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "source": "KS",
+      "count": 179,
+      "counts": {
+        "nonJob": 0,
+        "nonHttps": 0,
+        "missingDesc": 13,
+        "placeholderTitles": 0
+      },
+      "percents": {
+        "nonHttpsPct": 0,
+        "missingDescPct": 7.26
+      },
+      "averageScore": 98.5,
+      "statusCounts": {
+        "pass": 171,
+        "review": 8,
+        "quarantine": 0
+      },
+      "statusPercents": {
+        "pass": 95.53,
+        "review": 4.47,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 100,
-        "completeness": 50.64,
-        "duplication": 100
-      },
-      "reasonCounts": [
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 203
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 203
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 190
-        }
-      ]
-    },
-    {
-      "source": "KS",
-      "count": 182,
-      "counts": {
-        "nonJob": 0,
-        "nonHttps": 0,
-        "missingDesc": 8,
-        "placeholderTitles": 0
-      },
-      "percents": {
-        "nonHttpsPct": 0,
-        "missingDescPct": 4.4
-      },
-      "averageScore": 98.43,
-      "statusCounts": {
-        "pass": 173,
-        "review": 8,
-        "quarantine": 1
-      },
-      "statusPercents": {
-        "pass": 95.05,
-        "review": 4.4,
-        "quarantine": 0.55
-      },
-      "dimensionAverages": {
-        "relevance": 99.45,
-        "attribution": 100,
-        "link": 100,
-        "freshness": 98.02,
-        "completeness": 84.2,
+        "freshness": 97.99,
+        "completeness": 83.21,
         "duplication": 100
       },
       "reasonCounts": [
@@ -2824,19 +2794,19 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 182
+          "count": 179
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 155
+          "count": 152
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 8
+          "count": 13
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -2849,12 +2819,6 @@
           "severity": "info",
           "dimension": "freshness",
           "count": 7
-        },
-        {
-          "code": "source_labeled_staff_role",
-          "severity": "error",
-          "dimension": "relevance",
-          "count": 1
         }
       ]
     },
@@ -2978,34 +2942,34 @@
     },
     {
       "source": "NH",
-      "count": 135,
+      "count": 140,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 11,
+        "missingDesc": 9,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 8.15
+        "missingDescPct": 6.43
       },
-      "averageScore": 98.67,
+      "averageScore": 98.74,
       "statusCounts": {
-        "pass": 131,
+        "pass": 136,
         "review": 4,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 97.04,
-        "review": 2.96,
+        "pass": 97.14,
+        "review": 2.86,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.96,
-        "completeness": 84.26,
+        "freshness": 99,
+        "completeness": 84.79,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3013,19 +2977,19 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 123
+          "count": 128
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 102
+          "count": 107
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 11
+          "count": 9
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -3043,34 +3007,34 @@
     },
     {
       "source": "NM",
-      "count": 132,
+      "count": 126,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 41,
+        "missingDesc": 32,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 31.06
+        "missingDescPct": 25.4
       },
-      "averageScore": 97.7,
+      "averageScore": 97.87,
       "statusCounts": {
-        "pass": 126,
-        "review": 6,
+        "pass": 119,
+        "review": 7,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 95.45,
-        "review": 4.55,
+        "pass": 94.44,
+        "review": 5.56,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 97.54,
-        "completeness": 77.58,
+        "freshness": 96.87,
+        "completeness": 79.52,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3078,31 +3042,31 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 106
+          "count": 100
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 93
+          "count": 92
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 41
+          "count": 32
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 10
+          "count": 13
         },
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "count": 6
+          "count": 7
         }
       ]
     },
@@ -3112,14 +3076,14 @@
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 10,
+        "missingDesc": 9,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 8.47
+        "missingDescPct": 7.63
       },
-      "averageScore": 98.9,
+      "averageScore": 98.95,
       "statusCounts": {
         "pass": 117,
         "review": 1,
@@ -3135,7 +3099,7 @@
         "attribution": 100,
         "link": 99.62,
         "freshness": 99.92,
-        "completeness": 87.42,
+        "completeness": 87.92,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3143,19 +3107,19 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 80
+          "count": 78
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 67
+          "count": 66
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 10
+          "count": 9
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -3177,14 +3141,14 @@
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 12,
+        "missingDesc": 11,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 10.26
+        "missingDescPct": 9.4
       },
-      "averageScore": 98.66,
+      "averageScore": 98.69,
       "statusCounts": {
         "pass": 117,
         "review": 0,
@@ -3200,7 +3164,7 @@
         "attribution": 100,
         "link": 100,
         "freshness": 99.66,
-        "completeness": 85.17,
+        "completeness": 85.51,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3214,13 +3178,13 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 53
+          "count": 52
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 12
+          "count": 11
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -3232,34 +3196,34 @@
     },
     {
       "source": "RI",
-      "count": 113,
+      "count": 114,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 11,
+        "missingDesc": 12,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 9.73
+        "missingDescPct": 10.53
       },
-      "averageScore": 98.65,
+      "averageScore": 98.62,
       "statusCounts": {
-        "pass": 110,
+        "pass": 111,
         "review": 3,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 97.35,
-        "review": 2.65,
+        "pass": 97.37,
+        "review": 2.63,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 99.73,
+        "relevance": 99.74,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.94,
-        "completeness": 87.88,
+        "freshness": 98.95,
+        "completeness": 87.54,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3267,19 +3231,19 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 86
+          "count": 87
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 25
+          "count": 26
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 11
+          "count": 12
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -3303,34 +3267,34 @@
     },
     {
       "source": "AZ",
-      "count": 89,
+      "count": 96,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 2,
+        "missingDesc": 15,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 2.25
+        "missingDescPct": 15.63
       },
-      "averageScore": 99.08,
+      "averageScore": 98.61,
       "statusCounts": {
-        "pass": 88,
+        "pass": 95,
         "review": 1,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 98.88,
-        "review": 1.12,
+        "pass": 98.96,
+        "review": 1.04,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 99.16,
-        "completeness": 87.75,
+        "freshness": 99.22,
+        "completeness": 83.49,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3338,25 +3302,25 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 70
+          "count": 80
         },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 67
+          "count": 66
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "count": 15
         },
         {
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
           "count": 5
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "count": 2
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -3368,20 +3332,20 @@
     },
     {
       "source": "UMass",
-      "count": 86,
+      "count": 87,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 4,
+        "missingDesc": 5,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 4.65
+        "missingDescPct": 5.75
       },
-      "averageScore": 98.9,
+      "averageScore": 98.85,
       "statusCounts": {
-        "pass": 86,
+        "pass": 87,
         "review": 0,
         "quarantine": 0
       },
@@ -3395,7 +3359,7 @@
         "attribution": 100,
         "link": 100,
         "freshness": 100,
-        "completeness": 86.8,
+        "completeness": 86.38,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3403,25 +3367,25 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 79
+          "count": 80
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 41
+          "count": 42
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 4
+          "count": 5
         }
       ]
     },
     {
       "source": "VT",
-      "count": 81,
+      "count": 80,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
@@ -3430,25 +3394,25 @@
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 4.94
+        "missingDescPct": 5
       },
-      "averageScore": 98.48,
+      "averageScore": 98.46,
       "statusCounts": {
-        "pass": 69,
+        "pass": 68,
         "review": 12,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 85.19,
-        "review": 14.81,
+        "pass": 85,
+        "review": 15,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 94.94,
-        "completeness": 86.17,
+        "freshness": 94.88,
+        "completeness": 85.94,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3456,7 +3420,7 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 74
+          "count": 75
         },
         {
           "code": "missing_department",
@@ -3486,7 +3450,7 @@
     },
     {
       "source": "SD",
-      "count": 60,
+      "count": 59,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
@@ -3497,23 +3461,23 @@
         "nonHttpsPct": 0,
         "missingDescPct": 0
       },
-      "averageScore": 98.9,
+      "averageScore": 98.92,
       "statusCounts": {
-        "pass": 59,
+        "pass": 58,
         "review": 1,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 98.33,
-        "review": 1.67,
+        "pass": 98.31,
+        "review": 1.69,
         "quarantine": 0
       },
       "dimensionAverages": {
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.83,
-        "completeness": 88.67,
+        "freshness": 98.98,
+        "completeness": 88.64,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3521,7 +3485,7 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 59
+          "count": 58
         },
         {
           "code": "missing_deadline",
@@ -3533,7 +3497,7 @@
           "code": "aging_posting_no_evergreen_signal",
           "severity": "info",
           "dimension": "freshness",
-          "count": 3
+          "count": 2
         },
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -3598,34 +3562,34 @@
     },
     {
       "source": "DE",
-      "count": 53,
+      "count": 51,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 1,
+        "missingDesc": 0,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 1.89
+        "missingDescPct": 0
       },
-      "averageScore": 98.36,
+      "averageScore": 98.41,
       "statusCounts": {
-        "pass": 45,
+        "pass": 43,
         "review": 8,
         "quarantine": 0
       },
       "statusPercents": {
-        "pass": 84.91,
-        "review": 15.09,
+        "pass": 84.31,
+        "review": 15.69,
         "quarantine": 0
       },
       "dimensionAverages": {
-        "relevance": 99.43,
+        "relevance": 99.41,
         "attribution": 100,
         "link": 100,
-        "freshness": 94.43,
-        "completeness": 90.28,
+        "freshness": 94.22,
+        "completeness": 91.08,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3633,7 +3597,7 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 47
+          "count": 45
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -3651,12 +3615,6 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 2
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
           "count": 1
         },
         {
@@ -3669,20 +3627,20 @@
     },
     {
       "source": "ID",
-      "count": 42,
+      "count": 41,
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 3,
+        "missingDesc": 1,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 7.14
+        "missingDescPct": 2.44
       },
-      "averageScore": 98.69,
+      "averageScore": 98.88,
       "statusCounts": {
-        "pass": 42,
+        "pass": 41,
         "review": 0,
         "quarantine": 0
       },
@@ -3695,8 +3653,8 @@
         "relevance": 100,
         "attribution": 100,
         "link": 100,
-        "freshness": 98.81,
-        "completeness": 85.12,
+        "freshness": 98.78,
+        "completeness": 86.95,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3704,13 +3662,13 @@
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
-          "count": 38
+          "count": 37
         },
         {
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 28
+          "count": 26
         },
         {
           "code": "aging_posting_no_evergreen_signal",
@@ -3722,7 +3680,7 @@
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 3
+          "count": 1
         }
       ]
     },
@@ -3732,14 +3690,14 @@
       "counts": {
         "nonJob": 0,
         "nonHttps": 0,
-        "missingDesc": 4,
+        "missingDesc": 3,
         "placeholderTitles": 0
       },
       "percents": {
         "nonHttpsPct": 0,
-        "missingDescPct": 10.81
+        "missingDescPct": 8.11
       },
-      "averageScore": 98.54,
+      "averageScore": 98.65,
       "statusCounts": {
         "pass": 36,
         "review": 1,
@@ -3755,7 +3713,7 @@
         "attribution": 100,
         "link": 100,
         "freshness": 99.32,
-        "completeness": 85.14,
+        "completeness": 86.22,
         "duplication": 100
       },
       "reasonCounts": [
@@ -3769,13 +3727,13 @@
           "code": "missing_deadline",
           "severity": "info",
           "dimension": "completeness",
-          "count": 12
+          "count": 11
         },
         {
           "code": "missing_description",
           "severity": "info",
           "dimension": "completeness",
-          "count": 4
+          "count": 3
         },
         {
           "code": "stale_posting_no_evergreen_signal",
