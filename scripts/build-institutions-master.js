@@ -17,6 +17,7 @@ import { institutionMetadataOverride } from "./lib/institution-metadata-override
 import { isSuspiciousSyntheticCareerUrl } from "./lib/institution-audit.js";
 import { appendUniqueInstitutionNote, dedupeNotesText } from "./lib/institution-notes.js";
 import { isCareerLinkQuarantineApplicable } from "./lib/career-link-quarantine.js";
+import { buildInstitutionResolver, isJobsOnlyRow, JOBS_ONLY_NOTE } from "./lib/institution-identity.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -104,15 +105,12 @@ function buildQuarantineMap() {
 
 function main() {
   const configured = loadCampusConfigs();
-
-  const jobsData = readJsonOrNull(JOBS_PATH) || {};
-  const jobs = Array.isArray(jobsData.jobs) ? jobsData.jobs : [];
-  const jobCountByCollege = new Map();
-  for (const j of jobs) {
-    const name = canonicalInstitutionName(j?.college);
-    if (!name) continue;
-    jobCountByCollege.set(name, (jobCountByCollege.get(name) || 0) + 1);
-  }
+  const {
+    lookup: ipedsByName,
+    relaxedLookup: ipedsByRelaxedName,
+    unitidLookup: ipedsByUnitid,
+    file: ipedsFile,
+  } = buildIpedsLookup();
 
   const existing = readJsonOrNull(OUT_PATH);
   const existingMap = new Map();
@@ -127,6 +125,53 @@ function main() {
       : { ...row, name: canonicalName, aliases: [...aliases].sort() };
     existingMap.set(canonicalKey, merged);
   }
+
+  // Fold new spellings of known colleges into their existing row instead of
+  // minting a duplicate. Anchors are configured campuses plus curated master
+  // rows; rows that exist only because a job carried that label are not.
+  const configuredNames = configured.map((c) => canonicalInstitutionName(c.name)).filter(Boolean);
+  const anchors = [
+    ...configuredNames.map((name) => existingMap.get(normalizeNameKey(name)) || { name }),
+    ...[...existingMap.values()].filter((row) => !isJobsOnlyRow(row)),
+  ];
+  const resolveInstitution = buildInstitutionResolver({
+    anchors,
+    ipedsByName,
+    ipedsByRelaxedName,
+    nameKey: normalizeNameKey,
+    relaxedKey: relaxedInstitutionNameKey,
+  });
+  const foldedAliases = new Map(); // anchor name key -> Set of folded labels
+  const recordFold = (label, target) => {
+    const targetKey = normalizeNameKey(target);
+    if (!foldedAliases.has(targetKey)) foldedAliases.set(targetKey, new Set());
+    foldedAliases.get(targetKey).add(clean(label));
+  };
+
+  // Jobs-only rows left over from earlier runs that now resolve to an anchor.
+  for (const [key, row] of [...existingMap.entries()]) {
+    if (!isJobsOnlyRow(row)) continue;
+    const target = resolveInstitution(row.name);
+    if (!target || normalizeNameKey(target) === key) continue;
+    existingMap.delete(key);
+    for (const label of [row.name, ...(row.aliases || [])]) recordFold(label, target);
+  }
+
+  const jobsData = readJsonOrNull(JOBS_PATH) || {};
+  const jobs = Array.isArray(jobsData.jobs) ? jobsData.jobs : [];
+  const jobCountByCollege = new Map();
+  for (const j of jobs) {
+    let name = canonicalInstitutionName(j?.college);
+    if (!name) continue;
+    const target = resolveInstitution(name);
+    if (target && target !== name) {
+      recordFold(name, target);
+      name = target;
+    }
+    jobCountByCollege.set(name, (jobCountByCollege.get(name) || 0) + 1);
+  }
+  const foldedCount = [...foldedAliases.values()].reduce((n, s) => n + s.size, 0);
+  if (foldedCount) console.log(`Folded ${foldedCount} job-feed label variant(s) into existing institutions`);
 
   const overrides = buildOverridesMap();
   const linkStatusByName = buildLinkStatusMap();
@@ -297,7 +342,7 @@ function main() {
         last_checked_at: new Date().toISOString(),
         // Self-heal any duplicate sentences already carried forward on prev.notes
         // (issue #161) even though this branch doesn't append anything new.
-        notes: dedupeNotesText(prev.notes) || "Present in jobs data but missing from explicit campus config.",
+        notes: dedupeNotesText(prev.notes) || JOBS_ONLY_NOTE,
       })
     );
   }
@@ -338,20 +383,22 @@ function main() {
             ? false
             : Boolean(urls.coverage_source) ||
               prev.coverage_status === "covered" ||
-              prev.notes === "Present in jobs data but missing from explicit campus config."),
+              prev.notes === JOBS_ONLY_NOTE),
       })
     );
+  }
+
+  for (const r of result) {
+    const folded = foldedAliases.get(normalizeNameKey(r.name));
+    if (!folded) continue;
+    const aliases = new Set(r.aliases || []);
+    for (const label of folded) if (label && label !== r.name) aliases.add(label);
+    r.aliases = [...aliases].sort();
   }
 
   // Enrich every record with IPEDS metadata (state/control/level/sector/unitid).
   // IPEDS is the source of truth; fall back to the prior value only when the name
   // doesn't match a known institution.
-  const {
-    lookup: ipedsByName,
-    relaxedLookup: ipedsByRelaxedName,
-    unitidLookup: ipedsByUnitid,
-    file: ipedsFile,
-  } = buildIpedsLookup();
   let ipedsMatched = 0;
   for (const r of result) {
     const hit =

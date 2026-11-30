@@ -232,6 +232,10 @@ export function buildLookupByName(mappedRows) {
 // this is intentionally not a fuzzy/string-distance match.
 export function relaxedInstitutionNameKey(value) {
   return clean(value)
+    // Fold diacritics ("San José" -> "San Jose") before the non-alphanumeric
+    // strip below would otherwise split the word at the accented letter.
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
     .replace(/\((?:SUNY|WV|KS|UTAH)\)$/i, "")
     .replace(/^SUNY\s+/i, "")
     .replace(/^UMass\s+/i, "University of Massachusetts ")
