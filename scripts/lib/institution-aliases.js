@@ -71,7 +71,7 @@ const ALIASES = new Map(
     ["Minnesota State (Hutchinson)", "Ridgewater College"],
     ["Minnesota State (Inver Grove Heights)", "Inver Hills Community College"],
     ["Minnesota State (Msse Winona Campus)", "Minnesota State College Southeast"],
-    ["Minnesota State (Msta Moorhead Campus)", "Minnesota State University Moorhead"],
+    ["Minnesota State (Msta Moorhead Campus)", "Minnesota State Community and Technical College"],
     ["Minnesota State (Msta Wadena Campus)", "Minnesota State Community and Technical College"],
     ["Minnesota State (Mwst Jackson Campus)", "Minnesota West Community and Technical College"],
     ["Minnesota State (Mwst Pipestone Campus)", "Minnesota West Community and Technical College"],
