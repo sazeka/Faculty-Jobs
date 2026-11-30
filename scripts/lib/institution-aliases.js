@@ -94,6 +94,7 @@ const ALIASES = new Map(
     // Scraper spelling variants of IPEDS names (ampersand, diacritic).
     ["Alexandria Technical and Community College", "Alexandria Technical & Community College"],
     ["San José City College", "San Jose City College"],
+    ["Feather River College", "Feather River Community College District"],
     // Same UNITID (174756); the configured scrape source uses the IPEDS
     // spelling without the period.
     ["St. Cloud Technical and Community College", "St Cloud Technical and Community College"],
