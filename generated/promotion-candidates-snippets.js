@@ -1,3 +1,3 @@
 // Candidate campus config entries generated from institutions-master
-// Generated: 2026-11-21T21:30:05.094Z
+// Generated: 2026-11-30T19:04:24.084Z
 
