@@ -4,91 +4,91 @@
 <style>
 :root{color-scheme:light;--ink:#152439;--muted:#607086;--line:#dbe3ec;--panel:#f6f9fc;--blue:#1f5f99;--red:#9b2c2c;--green:#17643c}*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.wrap{width:min(1180px,calc(100% - 32px));margin:36px auto 64px}h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0 0 8px}h2{margin:34px 0 12px}.muted,.meta{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:22px 0}.card{border:1px solid var(--line);border-radius:14px;padding:15px;background:var(--panel)}.label{text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-size:11px;font-weight:700}.value{font-size:28px;font-weight:750}.value.small{font-size:22px}.ok,.alert{border-radius:10px;padding:12px 15px;margin:18px 0}.ok{background:#edf8f1;color:var(--green)}.alert{background:#fff0f0;color:var(--red)}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:720px}th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eef3f8;font-size:12px}tr:last-child td{border-bottom:0}a{color:var(--blue)}code{font-size:12px}.note{border-left:4px solid var(--blue);padding:4px 14px;color:var(--muted)}
 </style></head><body><main class="wrap">
-<h1>Post quality dashboard</h1><p class="meta">Generated 2026-12-01T22:41:38.009Z · scoring model v1</p>
+<h1>Post quality dashboard</h1><p class="meta">Generated 2026-12-05T13:34:04.799Z · scoring model v1</p>
 <p class="note">This is a report-only audit. Quarantined posts remain in the public catalog until a person confirms that they should be excluded.</p>
 <div class="grid">
-<div class="card"><div class="label">Average score</div><div class="value">98.32</div></div>
-<div class="card"><div class="label">Pass</div><div class="value">23616</div><div class="muted">93.51%</div></div>
-<div class="card"><div class="label">Review</div><div class="value">1637</div><div class="muted">6.48%</div></div>
+<div class="card"><div class="label">Average score</div><div class="value">98.26</div></div>
+<div class="card"><div class="label">Pass</div><div class="value">23712</div><div class="muted">93.64%</div></div>
+<div class="card"><div class="label">Review</div><div class="value">1610</div><div class="muted">6.36%</div></div>
 <div class="card"><div class="label">Quarantine</div><div class="value">1</div><div class="muted">0%</div></div>
 <div class="card"><div class="label">Reviewed precision</div><div class="value small">100%</div><div class="muted">1 labels</div></div>
-<div class="card"><div class="label">Missing descriptions</div><div class="value small">3909</div><div class="muted">15.48%</div></div>
+<div class="card"><div class="label">Missing descriptions</div><div class="value small">4334</div><div class="muted">17.11%</div></div>
 </div><div class="ok">All configured automated thresholds passed.</div>
-<h2>Dimension averages</h2><div class="grid"><div class="card"><div class="label">relevance</div><div class="value small">99.86</div></div>
+<h2>Dimension averages</h2><div class="grid"><div class="card"><div class="label">relevance</div><div class="value small">99.87</div></div>
 <div class="card"><div class="label">attribution</div><div class="value small">100</div></div>
 <div class="card"><div class="label">link</div><div class="value small">99.98</div></div>
-<div class="card"><div class="label">freshness</div><div class="value small">97.77</div></div>
-<div class="card"><div class="label">completeness</div><div class="value small">83.43</div></div>
+<div class="card"><div class="label">freshness</div><div class="value small">97.79</div></div>
+<div class="card"><div class="label">completeness</div><div class="value small">82.81</div></div>
 <div class="card"><div class="label">duplication</div><div class="value small">100</div></div></div>
-<h2>Most common reason codes</h2><div class="table-wrap"><table><thead><tr><th>Reason</th><th>Severity</th><th>Dimension</th><th>Posts</th></tr></thead><tbody><tr><td><code>missing_department</code></td><td>info</td><td>completeness</td><td>19555</td></tr>
-<tr><td><code>missing_deadline</code></td><td>info</td><td>completeness</td><td>16853</td></tr>
-<tr><td><code>missing_description</code></td><td>info</td><td>completeness</td><td>3909</td></tr>
-<tr><td><code>stale_posting_no_evergreen_signal</code></td><td>warning</td><td>freshness</td><td>1511</td></tr>
-<tr><td><code>aging_posting_no_evergreen_signal</code></td><td>info</td><td>freshness</td><td>1474</td></tr>
-<tr><td><code>weak_academic_evidence</code></td><td>warning</td><td>relevance</td><td>114</td></tr>
-<tr><td><code>placeholder_location</code></td><td>info</td><td>completeness</td><td>69</td></tr>
-<tr><td><code>thin_description</code></td><td>info</td><td>completeness</td><td>42</td></tr>
-<tr><td><code>search_page_url</code></td><td>warning</td><td>link</td><td>13</td></tr>
+<h2>Most common reason codes</h2><div class="table-wrap"><table><thead><tr><th>Reason</th><th>Severity</th><th>Dimension</th><th>Posts</th></tr></thead><tbody><tr><td><code>missing_department</code></td><td>info</td><td>completeness</td><td>19600</td></tr>
+<tr><td><code>missing_deadline</code></td><td>info</td><td>completeness</td><td>17218</td></tr>
+<tr><td><code>missing_description</code></td><td>info</td><td>completeness</td><td>4334</td></tr>
+<tr><td><code>aging_posting_no_evergreen_signal</code></td><td>info</td><td>freshness</td><td>1490</td></tr>
+<tr><td><code>stale_posting_no_evergreen_signal</code></td><td>warning</td><td>freshness</td><td>1490</td></tr>
+<tr><td><code>weak_academic_evidence</code></td><td>warning</td><td>relevance</td><td>108</td></tr>
+<tr><td><code>placeholder_location</code></td><td>info</td><td>completeness</td><td>72</td></tr>
+<tr><td><code>thin_description</code></td><td>info</td><td>completeness</td><td>20</td></tr>
+<tr><td><code>search_page_url</code></td><td>warning</td><td>link</td><td>12</td></tr>
 <tr><td><code>source_labeled_staff_role</code></td><td>error</td><td>relevance</td><td>1</td></tr></tbody></table></div>
-<h2>Quality by source</h2><div class="table-wrap"><table><thead><tr><th>Source</th><th>Posts</th><th>Score</th><th>Pass</th><th>Review</th><th>Quarantine</th><th>Top reasons</th></tr></thead><tbody><tr><td>KS</td><td>178</td><td>98.24</td><td>169</td><td>8</td><td>1 (0.56%)</td><td>missing_department (178), missing_deadline (152), missing_description (16)</td></tr>
-<tr><td>TX</td><td>2418</td><td>98.14</td><td>2146</td><td>272</td><td>0 (0%)</td><td>missing_department (1732), missing_deadline (1561), missing_description (453)</td></tr>
-<tr><td>NY</td><td>2347</td><td>97.56</td><td>2217</td><td>130</td><td>0 (0%)</td><td>missing_department (2153), missing_deadline (1932), missing_description (679)</td></tr>
-<tr><td>NC</td><td>1241</td><td>98.88</td><td>1116</td><td>125</td><td>0 (0%)</td><td>missing_department (739), missing_deadline (547), stale_posting_no_evergreen_signal (120)</td></tr>
-<tr><td>FL</td><td>1120</td><td>98.32</td><td>1079</td><td>41</td><td>0 (0%)</td><td>missing_department (880), missing_deadline (878), missing_description (184)</td></tr>
-<tr><td>OH</td><td>1095</td><td>98.63</td><td>1051</td><td>44</td><td>0 (0%)</td><td>missing_deadline (879), missing_department (874), missing_description (101)</td></tr>
-<tr><td>IL</td><td>1037</td><td>98.74</td><td>1007</td><td>30</td><td>0 (0%)</td><td>missing_deadline (797), missing_department (615), missing_description (124)</td></tr>
-<tr><td>NJ</td><td>974</td><td>97.99</td><td>892</td><td>82</td><td>0 (0%)</td><td>missing_department (739), missing_deadline (627), missing_description (218)</td></tr>
-<tr><td>PA</td><td>947</td><td>97.42</td><td>792</td><td>155</td><td>0 (0%)</td><td>missing_deadline (835), missing_department (816), missing_description (232)</td></tr>
-<tr><td>CA Private</td><td>943</td><td>98.62</td><td>884</td><td>59</td><td>0 (0%)</td><td>missing_department (634), missing_deadline (568), missing_description (115)</td></tr>
-<tr><td>MA</td><td>711</td><td>98.98</td><td>708</td><td>3</td><td>0 (0%)</td><td>missing_deadline (634), missing_department (464), missing_description (52)</td></tr>
-<tr><td>IN</td><td>706</td><td>98.78</td><td>694</td><td>12</td><td>0 (0%)</td><td>missing_deadline (664), missing_department (664), missing_description (32)</td></tr>
-<tr><td>WA</td><td>625</td><td>99.01</td><td>613</td><td>12</td><td>0 (0%)</td><td>missing_department (449), missing_deadline (168), aging_posting_no_evergreen_signal (51)</td></tr>
-<tr><td>WI</td><td>598</td><td>97.79</td><td>596</td><td>2</td><td>0 (0%)</td><td>missing_deadline (576), missing_department (526), missing_description (191)</td></tr>
-<tr><td>VA</td><td>588</td><td>98.22</td><td>581</td><td>7</td><td>0 (0%)</td><td>missing_department (501), missing_deadline (355), missing_description (112)</td></tr>
-<tr><td>GA</td><td>554</td><td>98.03</td><td>536</td><td>18</td><td>0 (0%)</td><td>missing_department (504), missing_deadline (341), missing_description (128)</td></tr>
-<tr><td>AL</td><td>532</td><td>98.52</td><td>411</td><td>121</td><td>0 (0%)</td><td>missing_deadline (243), missing_department (218), stale_posting_no_evergreen_signal (121)</td></tr>
-<tr><td>SC</td><td>522</td><td>98.37</td><td>450</td><td>72</td><td>0 (0%)</td><td>missing_department (434), missing_deadline (257), stale_posting_no_evergreen_signal (66)</td></tr>
-<tr><td>MO</td><td>513</td><td>98.88</td><td>496</td><td>17</td><td>0 (0%)</td><td>missing_deadline (482), missing_department (241), missing_description (65)</td></tr>
-<tr><td>MD</td><td>436</td><td>98.72</td><td>429</td><td>7</td><td>0 (0%)</td><td>missing_department (400), missing_deadline (225), missing_description (29)</td></tr>
-<tr><td>MI</td><td>434</td><td>98.54</td><td>353</td><td>81</td><td>0 (0%)</td><td>missing_deadline (251), missing_department (203), stale_posting_no_evergreen_signal (78)</td></tr>
-<tr><td>LA</td><td>397</td><td>97.75</td><td>372</td><td>25</td><td>0 (0%)</td><td>missing_department (368), missing_deadline (285), missing_description (109)</td></tr>
-<tr><td>CO</td><td>388</td><td>98.55</td><td>387</td><td>1</td><td>0 (0%)</td><td>missing_department (346), missing_deadline (213), missing_description (51)</td></tr>
-<tr><td>KY</td><td>353</td><td>98.25</td><td>350</td><td>3</td><td>0 (0%)</td><td>missing_department (323), missing_deadline (123), missing_description (70)</td></tr>
-<tr><td>TN</td><td>333</td><td>98.93</td><td>330</td><td>3</td><td>0 (0%)</td><td>missing_department (303), missing_deadline (274), aging_posting_no_evergreen_signal (16)</td></tr>
-<tr><td>CSU</td><td>326</td><td>99.17</td><td>326</td><td>0</td><td>0 (0%)</td><td>missing_deadline (299), missing_department (256), missing_description (3)</td></tr>
-<tr><td>OK</td><td>314</td><td>98.63</td><td>273</td><td>41</td><td>0 (0%)</td><td>missing_department (172), missing_deadline (164), aging_posting_no_evergreen_signal (44)</td></tr>
-<tr><td>MS</td><td>300</td><td>98.76</td><td>295</td><td>5</td><td>0 (0%)</td><td>missing_department (252), missing_deadline (102), aging_posting_no_evergreen_signal (21)</td></tr>
-<tr><td>AR</td><td>274</td><td>98.23</td><td>254</td><td>20</td><td>0 (0%)</td><td>missing_deadline (228), missing_department (124), missing_description (68)</td></tr>
-<tr><td>OR</td><td>272</td><td>98.27</td><td>270</td><td>2</td><td>0 (0%)</td><td>missing_department (236), missing_deadline (163), aging_posting_no_evergreen_signal (46)</td></tr>
-<tr><td>UT</td><td>272</td><td>98.56</td><td>239</td><td>33</td><td>0 (0%)</td><td>missing_department (200), missing_deadline (36), stale_posting_no_evergreen_signal (31)</td></tr>
-<tr><td>HI</td><td>248</td><td>98.81</td><td>232</td><td>16</td><td>0 (0%)</td><td>missing_department (187), missing_deadline (55), stale_posting_no_evergreen_signal (15)</td></tr>
-<tr><td>DC</td><td>241</td><td>97.95</td><td>173</td><td>68</td><td>0 (0%)</td><td>missing_department (212), missing_deadline (83), stale_posting_no_evergreen_signal (68)</td></tr>
-<tr><td>NV</td><td>241</td><td>97.86</td><td>241</td><td>0</td><td>0 (0%)</td><td>missing_department (192), missing_deadline (144), missing_description (81)</td></tr>
-<tr><td>CA CC</td><td>238</td><td>98.94</td><td>237</td><td>1</td><td>0 (0%)</td><td>missing_department (238), missing_deadline (203), aging_posting_no_evergreen_signal (12)</td></tr>
-<tr><td>MN</td><td>231</td><td>97.52</td><td>213</td><td>18</td><td>0 (0%)</td><td>missing_department (220), missing_deadline (115), missing_description (43)</td></tr>
-<tr><td>IA</td><td>220</td><td>98.59</td><td>203</td><td>17</td><td>0 (0%)</td><td>missing_department (213), missing_deadline (139), stale_posting_no_evergreen_signal (16)</td></tr>
-<tr><td>USG</td><td>208</td><td>95.05</td><td>208</td><td>0</td><td>0 (0%)</td><td>missing_deadline (208), missing_description (208), missing_department (197)</td></tr>
-<tr><td>UC</td><td>205</td><td>98.76</td><td>200</td><td>5</td><td>0 (0%)</td><td>missing_department (173), missing_deadline (8), missing_description (8)</td></tr>
-<tr><td>NE</td><td>190</td><td>98.21</td><td>189</td><td>1</td><td>0 (0%)</td><td>missing_department (182), missing_deadline (109), missing_description (39)</td></tr>
-<tr><td>WV</td><td>151</td><td>98.29</td><td>112</td><td>39</td><td>0 (0%)</td><td>missing_department (104), missing_deadline (86), stale_posting_no_evergreen_signal (39)</td></tr>
-<tr><td>MT</td><td>142</td><td>99.09</td><td>142</td><td>0</td><td>0 (0%)</td><td>missing_deadline (131), missing_department (121), missing_description (2)</td></tr>
-<tr><td>NH</td><td>140</td><td>98.44</td><td>134</td><td>6</td><td>0 (0%)</td><td>missing_department (125), missing_deadline (108), missing_description (15)</td></tr>
-<tr><td>NM</td><td>124</td><td>97.9</td><td>117</td><td>7</td><td>0 (0%)</td><td>missing_department (97), missing_deadline (91), missing_description (31)</td></tr>
-<tr><td>CT</td><td>121</td><td>98.15</td><td>121</td><td>0</td><td>0 (0%)</td><td>missing_department (108), missing_deadline (67), missing_description (28)</td></tr>
-<tr><td>ME</td><td>118</td><td>98.87</td><td>117</td><td>1</td><td>0 (0%)</td><td>missing_department (79), missing_deadline (67), missing_description (11)</td></tr>
-<tr><td>RI</td><td>111</td><td>98.5</td><td>108</td><td>3</td><td>0 (0%)</td><td>missing_department (85), missing_deadline (29), missing_description (15)</td></tr>
-<tr><td>UMass</td><td>87</td><td>98.79</td><td>87</td><td>0</td><td>0 (0%)</td><td>missing_department (81), missing_deadline (43), missing_description (6)</td></tr>
-<tr><td>AZ</td><td>86</td><td>98.95</td><td>85</td><td>1</td><td>0 (0%)</td><td>missing_deadline (68), missing_department (64), missing_description (5)</td></tr>
-<tr><td>VT</td><td>77</td><td>98.44</td><td>66</td><td>11</td><td>0 (0%)</td><td>missing_deadline (72), missing_department (58), stale_posting_no_evergreen_signal (11)</td></tr>
-<tr><td>SD</td><td>58</td><td>98.78</td><td>57</td><td>1</td><td>0 (0%)</td><td>missing_department (57), missing_deadline (19), aging_posting_no_evergreen_signal (2)</td></tr>
-<tr><td>Claremont Colleges</td><td>56</td><td>99.57</td><td>56</td><td>0</td><td>0 (0%)</td><td>missing_deadline (55), missing_department (23), aging_posting_no_evergreen_signal (1)</td></tr>
-<tr><td>DE</td><td>49</td><td>98.37</td><td>41</td><td>8</td><td>0 (0%)</td><td>missing_department (44), aging_posting_no_evergreen_signal (12), stale_posting_no_evergreen_signal (7)</td></tr>
-<tr><td>ID</td><td>41</td><td>98.88</td><td>41</td><td>0</td><td>0 (0%)</td><td>missing_department (37), missing_deadline (26), aging_posting_no_evergreen_signal (5)</td></tr>
-<tr><td>AK</td><td>37</td><td>98.65</td><td>36</td><td>1</td><td>0 (0%)</td><td>missing_department (35), missing_deadline (11), missing_description (3)</td></tr>
-<tr><td>WY</td><td>35</td><td>98.83</td><td>33</td><td>2</td><td>0 (0%)</td><td>missing_deadline (35), missing_department (29), search_page_url (1)</td></tr>
-<tr><td>ND</td><td>24</td><td>98.5</td><td>24</td><td>0</td><td>0 (0%)</td><td>missing_department (23), missing_deadline (7), missing_description (3)</td></tr>
-<tr><td>CT State</td><td>10</td><td>99</td><td>10</td><td>0</td><td>0 (0%)</td><td>missing_department (10)</td></tr>
-<tr><td>Herzing</td><td>9</td><td>99</td><td>9</td><td>0</td><td>0 (0%)</td><td>missing_deadline (9), missing_department (9)</td></tr>
+<h2>Quality by source</h2><div class="table-wrap"><table><thead><tr><th>Source</th><th>Posts</th><th>Score</th><th>Pass</th><th>Review</th><th>Quarantine</th><th>Top reasons</th></tr></thead><tbody><tr><td>KS</td><td>183</td><td>98.22</td><td>174</td><td>8</td><td>1 (0.55%)</td><td>missing_department (182), missing_deadline (157), missing_description (18)</td></tr>
+<tr><td>TX</td><td>2434</td><td>98.09</td><td>2192</td><td>242</td><td>0 (0%)</td><td>missing_department (1778), missing_deadline (1588), missing_description (496)</td></tr>
+<tr><td>NY</td><td>2350</td><td>97.54</td><td>2224</td><td>126</td><td>0 (0%)</td><td>missing_department (2156), missing_deadline (1950), missing_description (705)</td></tr>
+<tr><td>NC</td><td>1222</td><td>98.79</td><td>1088</td><td>134</td><td>0 (0%)</td><td>missing_department (727), missing_deadline (563), stale_posting_no_evergreen_signal (127)</td></tr>
+<tr><td>FL</td><td>1105</td><td>98.29</td><td>1064</td><td>41</td><td>0 (0%)</td><td>missing_deadline (881), missing_department (873), missing_description (185)</td></tr>
+<tr><td>OH</td><td>1068</td><td>98.56</td><td>1023</td><td>45</td><td>0 (0%)</td><td>missing_deadline (877), missing_department (851), missing_description (117)</td></tr>
+<tr><td>IL</td><td>1023</td><td>98.99</td><td>992</td><td>31</td><td>0 (0%)</td><td>missing_deadline (774), missing_department (601), aging_posting_no_evergreen_signal (91)</td></tr>
+<tr><td>NJ</td><td>985</td><td>98.07</td><td>883</td><td>102</td><td>0 (0%)</td><td>missing_department (745), missing_deadline (634), missing_description (192)</td></tr>
+<tr><td>CA Private</td><td>954</td><td>98.51</td><td>895</td><td>59</td><td>0 (0%)</td><td>missing_department (626), missing_deadline (589), missing_description (145)</td></tr>
+<tr><td>PA</td><td>948</td><td>97.44</td><td>794</td><td>154</td><td>0 (0%)</td><td>missing_deadline (834), missing_department (817), missing_description (230)</td></tr>
+<tr><td>IN</td><td>711</td><td>98.66</td><td>699</td><td>12</td><td>0 (0%)</td><td>missing_deadline (673), missing_department (669), missing_description (54)</td></tr>
+<tr><td>MA</td><td>708</td><td>98.84</td><td>704</td><td>4</td><td>0 (0%)</td><td>missing_deadline (632), missing_department (458), missing_description (76)</td></tr>
+<tr><td>WA</td><td>625</td><td>99.07</td><td>613</td><td>12</td><td>0 (0%)</td><td>missing_department (431), missing_deadline (166), aging_posting_no_evergreen_signal (52)</td></tr>
+<tr><td>WI</td><td>611</td><td>97.67</td><td>608</td><td>3</td><td>0 (0%)</td><td>missing_deadline (590), missing_department (533), missing_description (212)</td></tr>
+<tr><td>VA</td><td>605</td><td>98.38</td><td>602</td><td>3</td><td>0 (0%)</td><td>missing_department (516), missing_deadline (342), missing_description (100)</td></tr>
+<tr><td>AL</td><td>532</td><td>98.45</td><td>411</td><td>121</td><td>0 (0%)</td><td>missing_deadline (252), missing_department (218), stale_posting_no_evergreen_signal (121)</td></tr>
+<tr><td>GA</td><td>532</td><td>97.41</td><td>512</td><td>20</td><td>0 (0%)</td><td>missing_department (453), missing_deadline (410), missing_description (202)</td></tr>
+<tr><td>MO</td><td>521</td><td>98.78</td><td>503</td><td>18</td><td>0 (0%)</td><td>missing_deadline (489), missing_department (252), missing_description (75)</td></tr>
+<tr><td>SC</td><td>507</td><td>98.49</td><td>441</td><td>66</td><td>0 (0%)</td><td>missing_department (421), missing_deadline (253), stale_posting_no_evergreen_signal (66)</td></tr>
+<tr><td>MD</td><td>474</td><td>98.41</td><td>467</td><td>7</td><td>0 (0%)</td><td>missing_department (438), missing_deadline (265), missing_description (67)</td></tr>
+<tr><td>MI</td><td>425</td><td>98.59</td><td>345</td><td>80</td><td>0 (0%)</td><td>missing_deadline (245), missing_department (193), stale_posting_no_evergreen_signal (79)</td></tr>
+<tr><td>CO</td><td>401</td><td>98.45</td><td>400</td><td>1</td><td>0 (0%)</td><td>missing_department (358), missing_deadline (229), missing_description (63)</td></tr>
+<tr><td>LA</td><td>366</td><td>97.88</td><td>341</td><td>25</td><td>0 (0%)</td><td>missing_department (338), missing_deadline (264), missing_description (87)</td></tr>
+<tr><td>TN</td><td>356</td><td>98.52</td><td>350</td><td>6</td><td>0 (0%)</td><td>missing_department (326), missing_deadline (297), missing_description (37)</td></tr>
+<tr><td>KY</td><td>354</td><td>98.22</td><td>351</td><td>3</td><td>0 (0%)</td><td>missing_department (323), missing_deadline (129), missing_description (73)</td></tr>
+<tr><td>CSU</td><td>330</td><td>99.1</td><td>330</td><td>0</td><td>0 (0%)</td><td>missing_deadline (303), missing_department (257), missing_description (10)</td></tr>
+<tr><td>OK</td><td>319</td><td>98.55</td><td>278</td><td>41</td><td>0 (0%)</td><td>missing_department (175), missing_deadline (171), aging_posting_no_evergreen_signal (44)</td></tr>
+<tr><td>MS</td><td>292</td><td>98.83</td><td>288</td><td>4</td><td>0 (0%)</td><td>missing_department (246), missing_deadline (99), aging_posting_no_evergreen_signal (21)</td></tr>
+<tr><td>OR</td><td>290</td><td>98</td><td>288</td><td>2</td><td>0 (0%)</td><td>missing_department (253), missing_deadline (187), missing_description (67)</td></tr>
+<tr><td>AR</td><td>278</td><td>98.23</td><td>257</td><td>21</td><td>0 (0%)</td><td>missing_deadline (230), missing_department (126), missing_description (67)</td></tr>
+<tr><td>UT</td><td>268</td><td>98.6</td><td>237</td><td>31</td><td>0 (0%)</td><td>missing_department (198), missing_deadline (35), stale_posting_no_evergreen_signal (31)</td></tr>
+<tr><td>CA CC</td><td>254</td><td>98.69</td><td>253</td><td>1</td><td>0 (0%)</td><td>missing_department (254), missing_deadline (219), missing_description (16)</td></tr>
+<tr><td>HI</td><td>249</td><td>98.28</td><td>233</td><td>16</td><td>0 (0%)</td><td>missing_department (189), missing_deadline (90), missing_description (49)</td></tr>
+<tr><td>NV</td><td>237</td><td>97.73</td><td>237</td><td>0</td><td>0 (0%)</td><td>missing_department (189), missing_deadline (143), missing_description (87)</td></tr>
+<tr><td>NE</td><td>233</td><td>97.45</td><td>230</td><td>3</td><td>0 (0%)</td><td>missing_department (225), missing_deadline (152), missing_description (87)</td></tr>
+<tr><td>DC</td><td>232</td><td>97.84</td><td>181</td><td>51</td><td>0 (0%)</td><td>missing_department (206), missing_deadline (94), stale_posting_no_evergreen_signal (51)</td></tr>
+<tr><td>IA</td><td>225</td><td>98.24</td><td>206</td><td>19</td><td>0 (0%)</td><td>missing_department (218), missing_deadline (152), missing_description (20)</td></tr>
+<tr><td>MN</td><td>220</td><td>97.61</td><td>202</td><td>18</td><td>0 (0%)</td><td>missing_department (209), missing_deadline (107), missing_description (34)</td></tr>
+<tr><td>UC</td><td>215</td><td>98.7</td><td>212</td><td>3</td><td>0 (0%)</td><td>missing_department (182), missing_deadline (17), missing_description (17)</td></tr>
+<tr><td>USG</td><td>203</td><td>95</td><td>202</td><td>1</td><td>0 (0%)</td><td>missing_deadline (203), missing_description (203), missing_department (194)</td></tr>
+<tr><td>WV</td><td>151</td><td>98.29</td><td>112</td><td>39</td><td>0 (0%)</td><td>missing_department (104), missing_deadline (87), stale_posting_no_evergreen_signal (39)</td></tr>
+<tr><td>MT</td><td>142</td><td>99.04</td><td>142</td><td>0</td><td>0 (0%)</td><td>missing_deadline (132), missing_department (121), missing_description (4)</td></tr>
+<tr><td>CT</td><td>130</td><td>98.3</td><td>130</td><td>0</td><td>0 (0%)</td><td>missing_department (117), missing_deadline (67), missing_description (25)</td></tr>
+<tr><td>NH</td><td>125</td><td>98.74</td><td>121</td><td>4</td><td>0 (0%)</td><td>missing_department (113), missing_deadline (93), missing_description (8)</td></tr>
+<tr><td>NM</td><td>116</td><td>98.09</td><td>109</td><td>7</td><td>0 (0%)</td><td>missing_department (89), missing_deadline (83), missing_description (23)</td></tr>
+<tr><td>RI</td><td>106</td><td>98.77</td><td>104</td><td>2</td><td>0 (0%)</td><td>missing_department (79), missing_deadline (23), missing_description (10)</td></tr>
+<tr><td>ME</td><td>105</td><td>98.82</td><td>105</td><td>0</td><td>0 (0%)</td><td>missing_department (75), missing_deadline (64), missing_description (12)</td></tr>
+<tr><td>AZ</td><td>98</td><td>98.32</td><td>97</td><td>1</td><td>0 (0%)</td><td>missing_deadline (83), missing_department (70), missing_description (22)</td></tr>
+<tr><td>UMass</td><td>88</td><td>98.93</td><td>88</td><td>0</td><td>0 (0%)</td><td>missing_department (82), missing_deadline (40), missing_description (3)</td></tr>
+<tr><td>VT</td><td>76</td><td>98.41</td><td>65</td><td>11</td><td>0 (0%)</td><td>missing_deadline (71), missing_department (58), stale_posting_no_evergreen_signal (11)</td></tr>
+<tr><td>SD</td><td>63</td><td>98.41</td><td>62</td><td>1</td><td>0 (0%)</td><td>missing_department (62), missing_deadline (24), missing_description (8)</td></tr>
+<tr><td>Claremont Colleges</td><td>55</td><td>99.58</td><td>55</td><td>0</td><td>0 (0%)</td><td>missing_deadline (54), missing_department (22), aging_posting_no_evergreen_signal (1)</td></tr>
+<tr><td>ID</td><td>51</td><td>97.82</td><td>51</td><td>0</td><td>0 (0%)</td><td>missing_department (45), missing_deadline (39), missing_description (15)</td></tr>
+<tr><td>DE</td><td>48</td><td>98.33</td><td>40</td><td>8</td><td>0 (0%)</td><td>missing_department (44), aging_posting_no_evergreen_signal (12), stale_posting_no_evergreen_signal (7)</td></tr>
+<tr><td>AK</td><td>37</td><td>98.54</td><td>36</td><td>1</td><td>0 (0%)</td><td>missing_department (35), missing_deadline (12), missing_description (4)</td></tr>
+<tr><td>WY</td><td>33</td><td>98.82</td><td>31</td><td>2</td><td>0 (0%)</td><td>missing_deadline (33), missing_department (27), search_page_url (1)</td></tr>
+<tr><td>ND</td><td>27</td><td>98.11</td><td>27</td><td>0</td><td>0 (0%)</td><td>missing_department (26), missing_deadline (10), missing_description (6)</td></tr>
+<tr><td>Herzing</td><td>11</td><td>99</td><td>11</td><td>0</td><td>0 (0%)</td><td>missing_deadline (11), missing_department (11)</td></tr>
+<tr><td>CT State</td><td>8</td><td>98.5</td><td>8</td><td>0</td><td>0 (0%)</td><td>missing_department (8), missing_deadline (1), missing_description (1)</td></tr>
 <tr><td>TCSG</td><td>8</td><td>98.5</td><td>8</td><td>0</td><td>0 (0%)</td><td>missing_department (8), missing_deadline (5), missing_description (1)</td></tr></tbody></table></div>
 <h2>Quarantine preview</h2><p class="muted">First 100 candidates. The complete machine-readable list is generated as <code>post-quality-quarantine.json</code>.</p><div class="table-wrap"><table><thead><tr><th>Score</th><th>Post</th><th>Source</th><th>Error reasons</th></tr></thead><tbody><tr><td>64</td><td><a href="https://kckcc.applicantstack.com/x/detail/a2s0rr3s3fmz" target="_blank" rel="noopener">Driver’s Education Instructor</a><div class="muted">Kansas City Kansas Community College</div></td><td>KS</td><td>source_labeled_staff_role</td></tr></tbody></table></div>
 <h2>How it works</h2><p class="muted">Every post receives scores for relevance, institution attribution, link quality, freshness, completeness, and duplicate grouping. Conservative error rules nominate likely false positives for quarantine; warnings route ambiguous records to review. A deterministic source-and-status sample supports repeatable human precision checks.</p>
