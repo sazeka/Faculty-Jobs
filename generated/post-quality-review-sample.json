@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:06:23.643Z",
+  "generatedAt": "2026-12-11T22:17:52.529Z",
   "qualityVersion": 1,
   "sampleSize": 200,
   "instructions": "Set humanLabel to valid or invalid, add optional notes, then copy confirmed labels into data/post-quality-human-labels.json.",
@@ -335,14 +335,41 @@
       "notes": ""
     },
     {
-      "id": "00d70103dbc2c5f4159f",
-      "score": 95,
+      "id": "00ac0d3761ee300e4455",
+      "score": 99,
       "status": "pass",
-      "title": "Assistant or Associate Professor, Heat Transfer and Fluid Mechanics, Mechanical Engineering",
-      "college": "Colorado School of Mines",
+      "title": "Cosmetology Faculty",
+      "college": "Red Rocks Community College",
       "source": "CO",
-      "url": "https://mines.wd1.myworkdayjobs.com/Mines_Careers/job/Colorado/ASSISTANT-OR-ASSOCIATE-PROFESSOR--HEAT-TRANSFER-AND-FLUID-MECHANICS--MECHANICAL-ENGINEERING_JR110346-1",
+      "url": "https://hr.cccs.edu/jobs/cosmetology-faculty-lakewood-colorado-united-states",
       "reasons": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
+      "id": "26e6b5cadfeb3209b85e",
+      "score": 85,
+      "status": "review",
+      "title": "Advanced Imaging Faculty",
+      "college": "Colorado Mountain College",
+      "source": "CO",
+      "url": "https://wd5.myworkdaysite.com/recruiting/coloradomtn/ColoradoMountainCollege/job/Edwards-CO-Vail-Valley/Advanced-Imaging-Faculty_JR101481-1",
+      "reasons": [
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
         {
           "code": "missing_description",
           "severity": "info",
@@ -814,14 +841,28 @@
       "notes": ""
     },
     {
-      "id": "00bdc94dd4bac48bf415",
-      "score": 100,
+      "id": "004e70d88110d7365291",
+      "score": 95,
       "status": "pass",
-      "title": "Assistant Professor of Law",
-      "college": "Northwestern University",
+      "title": "Assistant Professor (Tenure Track) - Cybersecurity",
+      "college": "DePaul University",
       "source": "IL",
-      "url": "https://careers.northwestern.edu/psc/hrnu_er/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=54417&PostingSeq=1",
+      "url": "https://academics.depaul.edu/faculty-jobs/Pages/position-detail.aspx?dpusearchbyid=977862",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
         {
           "code": "missing_deadline",
           "severity": "info",
@@ -930,6 +971,40 @@
       "source": "KS",
       "url": "https://kckcc.applicantstack.com/x/detail/a2s0rr37hqrb",
       "reasons": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
+      "id": "3eadffa39543fbdee34d",
+      "score": 64,
+      "status": "quarantine",
+      "title": "Driver’s Education Instructor",
+      "college": "Kansas City Kansas Community College",
+      "source": "KS",
+      "url": "https://kckcc.applicantstack.com/x/detail/a2s0rr3s3fmz",
+      "reasons": [
+        {
+          "code": "source_labeled_staff_role",
+          "severity": "error",
+          "dimension": "relevance",
+          "deduction": 100,
+          "detail": "The source labels this opening as full-time staff rather than faculty."
+        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -1118,13 +1193,13 @@
       "notes": ""
     },
     {
-      "id": "5312c9907985ef3afaea",
-      "score": 89,
+      "id": "40d14141e80f73ba8551",
+      "score": 86,
       "status": "review",
-      "title": "Chair, Department of Restorative Dentistry and Biomaterials Sciences — School of Dental Medicine",
+      "title": "Jacyk Distinguished Fellowship , AY 2027 — Faculty of Arts and Sciences",
       "college": "Harvard University",
       "source": "MA",
-      "url": "https://academicpositions.harvard.edu/postings/16751",
+      "url": "https://academicpositions.harvard.edu/postings/17196",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -1132,6 +1207,13 @@
           "dimension": "relevance",
           "deduction": 30,
           "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
         },
         {
           "code": "missing_deadline",
@@ -1250,14 +1332,21 @@
       "notes": ""
     },
     {
-      "id": "00f4534e72777a725959",
-      "score": 99,
+      "id": "017b82cd75cb490e9cd0",
+      "score": 95,
       "status": "pass",
-      "title": "Contracted Faculty of Practice (Adjunct): Business Management - On-Campus",
-      "college": "Concordia University-Saint Paul",
+      "title": "Minnesota State Internal Applicants for Assistant Professor of Accounting (Business Taxation)",
+      "college": "Metropolitan State University",
       "source": "MN",
-      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0838c33b10183aa4f3eb00892&id=8a78839e9b137672019b2e2603cf46ff&source=&lang=en",
+      "url": "https://wd115.myworkday.com/minnstate/d/inst/15$392530/9925$20930.htmld",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -1277,13 +1366,13 @@
       "notes": ""
     },
     {
-      "id": "0081ce7830d45476b477",
+      "id": "a3195df83d3832cbfabb",
       "score": 85,
       "status": "review",
-      "title": "Community Faculty - Individualized and Interdisciplinary Study",
-      "college": "Metropolitan State University",
+      "title": "Nursing, AD Faculty",
+      "college": "Dakota County Technical College",
       "source": "MN",
-      "url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers/job/St-Paul/Community-Faculty---Individualized-and-Interdisciplinary-Study_JR0000005751?Institution=a7c1912089511000d545c57bc0dd0001",
+      "url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers/job/MSTA---Detroit-Lakes-Campus/Nursing--AD-Faculty_JR0000006106",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -1446,6 +1535,47 @@
       "notes": ""
     },
     {
+      "id": "5c29de56fdf5a5ee82af",
+      "score": 85,
+      "status": "review",
+      "title": "Nursing Faculty",
+      "college": "Great Falls College Montana State University",
+      "source": "MT",
+      "url": "https://jobs.gfcmsu.edu/postings/2617",
+      "reasons": [
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
       "id": "004202a99eccdef8c7f7",
       "score": 99,
       "status": "pass",
@@ -1486,14 +1616,21 @@
       "notes": ""
     },
     {
-      "id": "22f3b7d10aace310aa70",
-      "score": 99,
+      "id": "0058fe7ccee820b97588",
+      "score": 95,
       "status": "pass",
-      "title": "Adjunct Inquiries",
-      "college": "Bismarck State College",
+      "title": "Assistant Professor of Practice - Robotics and Automation",
+      "college": "North Dakota State University",
       "source": "ND",
-      "url": "https://bismarckstate.edu/employment/JobOpenings#545",
+      "url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=2960307&PostingSeq=1",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -1871,14 +2008,21 @@
       "notes": ""
     },
     {
-      "id": "0160102886496944e854",
-      "score": 100,
+      "id": "013d9a09f0f102620517",
+      "score": 96,
       "status": "pass",
-      "title": "Adjunct Faculty - English Composition I & II",
-      "college": "Tulsa Community College",
+      "title": "Professor and Dean, School of Nursing",
+      "college": "Southern Nazarene University",
       "source": "OK",
-      "url": "https://www.schooljobs.com/careers/tulsacc/jobs/4889805/adjunct-faculty-english-composition-i-ii",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/F7214FB0C10447BB0C9F2B711C407CD2/jobs/300805",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_deadline",
           "severity": "info",
@@ -2052,20 +2196,27 @@
       "notes": ""
     },
     {
-      "id": "d61bc87016349f0cf8bf",
-      "score": 96,
+      "id": "1db3e3af8a8f01db508c",
+      "score": 85,
       "status": "review",
-      "title": "Assistant/Associate/Professor Operations Management",
-      "college": "Rhode Island College",
+      "title": "Lab Faculty- Montgomery, AL",
+      "college": "College Unbound",
       "source": "RI",
-      "url": "https://employment.ric.edu/postings/10980",
+      "url": "https://collegeunbound.edu/wp-content/uploads/2026/12/Lab_Faculty_AL.pdf",
       "reasons": [
         {
-          "code": "stale_posting_no_evergreen_signal",
+          "code": "weak_academic_evidence",
           "severity": "warning",
-          "dimension": "freshness",
-          "deduction": 25,
-          "detail": "Posting date 2024-09-24 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
         },
         {
           "code": "missing_department",
@@ -2321,13 +2472,13 @@
       "notes": ""
     },
     {
-      "id": "dbb0f6057fe6b7cb6ff3",
-      "score": 90,
+      "id": "3c9c5f00b1bf118043f4",
+      "score": 85,
       "status": "review",
-      "title": "Chair, Department of Pharmacology",
-      "college": "UC Davis",
+      "title": "Academic Palliative Medicine Faculty",
+      "college": "UC San Francisco",
       "source": "UC",
-      "url": "https://recruit.ucdavis.edu/JPF07856",
+      "url": "https://aprecruit.ucsf.edu/JPF06341",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -2335,6 +2486,27 @@
           "dimension": "relevance",
           "deduction": 30,
           "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -2349,6 +2521,47 @@
       "source": "UMass",
       "url": "https://employmentopportunities.umb.edu/boston/en-us/job/530437/assistant-professor-engineering",
       "reasons": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
+      "id": "70820118c5d4c6381329",
+      "score": 85,
+      "status": "review",
+      "title": "Simulation Lab Faculty A",
+      "college": "UMass Boston",
+      "source": "UMass",
+      "url": "https://employmentopportunities.umb.edu/boston/en-us/job/529639/simulation-lab-faculty-a",
+      "reasons": [
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -2441,13 +2654,13 @@
       "notes": ""
     },
     {
-      "id": "0039dadd470ae7bef8dc",
+      "id": "00360a0f26a698f75ad3",
       "score": 95,
       "status": "pass",
-      "title": "Adjunct Faculty Pool - Professor of Music",
-      "college": "Richard Bland College",
+      "title": "Instructor of Drama and Theatre-Performance",
+      "college": "Norfolk State University",
       "source": "VA",
-      "url": "https://www.jobs.virginia.gov/jobs/adjunct-faculty-pool-professor-of-music-prince-george-virginia-united-states-af1306ca-873a-4663-93c2-6860a7dc367f",
+      "url": "https://nsu.wd501.myworkdayjobs.com/nsu/job/Main-Campus/Instructor-of-Drama-and-Theatre-Performance_JR100574",
       "reasons": [
         {
           "code": "missing_description",
@@ -2475,13 +2688,13 @@
       "notes": ""
     },
     {
-      "id": "01041dc441cc63925245",
-      "score": 86,
+      "id": "8b1ac40c093e464921fd",
+      "score": 85,
       "status": "review",
-      "title": "Residential Faculty Operations and Data Analytics – School of Business",
-      "college": "Liberty University",
+      "title": "Nursing Faculty",
+      "college": "Southside College of Health Sciences",
       "source": "VA",
-      "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_faculty/job/Lynchburg-VA/Residential-Faculty-Operations--Supply-Chain--International-Business---School-of-Business_R0010103-1",
+      "url": "https://careers.bonsecours.com/bonsecoursmemorialcollegeofnursing/us/en/job/R293695/Nursing-Faculty-Southside-College-of-Health-Sciences",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -2496,6 +2709,13 @@
           "dimension": "completeness",
           "deduction": 35,
           "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
         },
         {
           "code": "missing_deadline",
@@ -2582,20 +2802,20 @@
       "notes": ""
     },
     {
-      "id": "124d83cd5cfb4f270bf1",
-      "score": 97,
+      "id": "02de3c438b1d3a40169e",
+      "score": 95,
       "status": "review",
-      "title": "WELDING INSTRUCTOR - Adjunct Pool",
-      "college": "Bates Technical College",
+      "title": "Early Childhood/Infant-Child Mental Health Instructors - Adjunct",
+      "college": "Green River College",
       "source": "WA",
-      "url": "https://www.schooljobs.com/careers/batesctc/jobs/4274796/welding-instructor-adjunct-pool",
+      "url": "https://www.schooljobs.com/careers/greenriveredu/jobs/3145457/early-childhood-infant-child-mental-health-instructors-adjunct",
       "reasons": [
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
-          "deduction": 25,
-          "detail": "Posting date 2024-01-02 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "deduction": 40,
+          "detail": "Posting date 2021-07-07 is more than 5 year(s) old with no evergreen/applicant-pool signal."
         },
         {
           "code": "missing_department",
@@ -2879,13 +3099,13 @@
       "notes": ""
     },
     {
-      "id": "162817299a51b95b8e6f",
+      "id": "19ef7ef14dcc2cfea839",
       "score": 97,
       "status": "review",
-      "title": "College of Arts and Sciences - Department of Applied Human Sciences (Child Life Faculty)",
+      "title": "College of Arts and Sciences - Department of Art, Architecture and Design (Interior Architecture and Design Faculty)",
       "college": "Harding University",
       "source": "AR",
-      "url": "https://www.harding.edu/about/offices-departments/hr/faculty-jobs#college-of-arts-and-sciences-department-of-applied-human-sciences-child-life-faculty",
+      "url": "https://www.harding.edu/about/offices-departments/hr/faculty-jobs#college-of-arts-and-sciences-department-of-art-architecture-and-design-interior-architectu",
       "reasons": [
         {
           "code": "stale_posting_no_evergreen_signal",
@@ -2933,14 +3153,21 @@
       "notes": ""
     },
     {
-      "id": "01fb37ea6bf82b26b186",
-      "score": 99,
+      "id": "01ab232f4c7ab0b155b0",
+      "score": 95,
       "status": "pass",
-      "title": "Agriculture or Agricultural Production (Initial Focus: Veterinary Technology Instructor)",
-      "college": "Ventura College",
+      "title": "Computer Science: Contract Instructor-College Credit",
+      "college": "San Diego City College",
       "source": "CA CC",
-      "url": "https://www.communitycollegecareerconnect.com/jobs/cmwfis8a8000201qj68katbi3",
+      "url": "https://www.communitycollegecareerconnect.com/jobs/cmxdwzyil002r01k5t2bwkl0i",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -2960,14 +3187,29 @@
       "notes": ""
     },
     {
-      "id": "00e3d8ffd6908f41de1c",
-      "score": 100,
+      "id": "00e279bcd60114c25f37",
+      "score": 96,
       "status": "pass",
-      "title": "Adjunct - Professor, History",
-      "college": "Crafton Hills College",
+      "title": "Assistant Professor, Anatomy",
+      "college": "San Bernardino Community College District",
       "source": "CA Private",
-      "url": "https://www.schooljobs.com/careers/sbccd/jobs/4067135/adjunct-professor-history",
-      "reasons": [],
+      "url": "https://www.schooljobs.com/careers/sbccd/jobs/5557636/assistant-professor-anatomy",
+      "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
       "humanLabel": null,
       "notes": ""
     },
@@ -3019,14 +3261,77 @@
       "notes": ""
     },
     {
-      "id": "01ac334e806e9c5716ab",
-      "score": 100,
+      "id": "00d70103dbc2c5f4159f",
+      "score": 95,
       "status": "pass",
-      "title": "Adjunct Faculty, Fritz Knoebel School of Hospitality Management",
-      "college": "University of Denver",
+      "title": "Assistant or Associate Professor, Heat Transfer and Fluid Mechanics, Mechanical Engineering",
+      "college": "Colorado School of Mines",
       "source": "CO",
-      "url": "https://jobs.du.edu/jobs/adjunct-faculty-fritz-knoebel-school-of-hospitality-management-denver-co-colorado-united-states",
-      "reasons": [],
+      "url": "https://mines.wd1.myworkdayjobs.com/Mines_Careers/job/Colorado/ASSISTANT-OR-ASSOCIATE-PROFESSOR--HEAT-TRANSFER-AND-FLUID-MECHANICS--MECHANICAL-ENGINEERING_JR110346-1",
+      "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
+      "id": "3263a4c4747f7dd45b4c",
+      "score": 85,
+      "status": "review",
+      "title": "Nursing Faculty",
+      "college": "Red Rocks Community College",
+      "source": "CO",
+      "url": "https://hr.cccs.edu/jobs/nursing-faculty-arvada-colorado-united-states",
+      "reasons": [
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
       "humanLabel": null,
       "notes": ""
     },
@@ -3144,20 +3449,34 @@
       "notes": ""
     },
     {
-      "id": "0ca7b664eeb29a293981",
-      "score": 99,
+      "id": "03ac06657f0931ea4ee9",
+      "score": 95,
       "status": "pass",
-      "title": "Adjunct Instructor (Fluid Power)",
-      "college": "Delaware Technical Community College-Terry",
+      "title": "Physician Assistant, Director of Didactic Education, Open Rank Continuing Track Faculty",
+      "college": "University of Delaware",
       "source": "DE",
-      "url": "https://dtcc.peopleadmin.com/postings/16816",
+      "url": "https://careers.udel.edu/cw/en-us/job/504158/physician-assistant-director-of-didactic-education-open-rank-continuing-track-faculty",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -3252,14 +3571,21 @@
       "notes": ""
     },
     {
-      "id": "0079924a78caf3b790a6",
-      "score": 99,
+      "id": "0059396328afa9277e18",
+      "score": 95,
       "status": "pass",
-      "title": "Assistant/Associate Professor of Biochemistry",
-      "college": "Thomas University",
+      "title": "Assistant Professor of Dental Hygiene",
+      "college": "Georgia State University-Perimeter College",
       "source": "GA",
-      "url": "https://www.thomasu.edu/assistant-associate-professor-of-biochemistry",
+      "url": "https://facultycareers.gsu.edu/postings/7660",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -3380,14 +3706,21 @@
       "notes": ""
     },
     {
-      "id": "0278de413c21074f7c18",
-      "score": 99,
+      "id": "02c0e12686d175efc2ce",
+      "score": 98,
       "status": "pass",
-      "title": "Postdoctoral Research Associate - Ames National Laboratory",
-      "college": "Iowa State University",
+      "title": "Adjunct Faculty Pool, Anthropology",
+      "college": "Eastern Iowa Community College District",
       "source": "IA",
-      "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Postdoctoral-Research-Associate---Ames-National-Laboratory_R20023",
+      "url": "https://eicc.peopleadmin.com/postings/2676",
       "reasons": [
+        {
+          "code": "aging_posting_no_evergreen_signal",
+          "severity": "info",
+          "dimension": "freshness",
+          "deduction": 10,
+          "detail": "Posting date 2025-03-25 is more than 1 year(s) old with no evergreen/applicant-pool signal."
+        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -3454,13 +3787,13 @@
       "notes": ""
     },
     {
-      "id": "01130f0c5eaac8c1e6fe",
+      "id": "00bdc94dd4bac48bf415",
       "score": 100,
       "status": "pass",
-      "title": "Correctional Adjunct Instructor at Hill Correctional Center",
-      "college": "Lake Land College",
+      "title": "Assistant Professor of Law",
+      "college": "Northwestern University",
       "source": "IL",
-      "url": "https://www.schooljobs.com/careers/lakelandcollege/jobs/5500715/correctional-adjunct-instructor-at-hill-correctional-center",
+      "url": "https://careers.northwestern.edu/psc/hrnu_er/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=54417&PostingSeq=1",
       "reasons": [
         {
           "code": "missing_deadline",
@@ -3744,13 +4077,13 @@
       "notes": ""
     },
     {
-      "id": "60213a245ab4be9af251",
-      "score": 85,
+      "id": "5312c9907985ef3afaea",
+      "score": 89,
       "status": "review",
-      "title": "Peura Professorship | Biomedical Engineering",
-      "college": "Worcester Polytechnic Institute",
+      "title": "Chair, Department of Restorative Dentistry and Biomaterials Sciences — School of Dental Medicine",
+      "college": "Harvard University",
       "source": "MA",
-      "url": "https://wpi.wd5.myworkdayjobs.com/WPI_External_Career_Site/job/Worcester/Peura-Professorship---Biomedical-Engineering_R0003781",
+      "url": "https://academicpositions.harvard.edu/postings/16751",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -3758,20 +4091,6 @@
           "dimension": "relevance",
           "deduction": 30,
           "detail": "No strong academic appointment signal appears in the title or normalized metadata."
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
         },
         {
           "code": "missing_deadline",
@@ -3932,27 +4251,20 @@
       "notes": ""
     },
     {
-      "id": "17f9f01701085981525c",
-      "score": 85,
+      "id": "b7fcf89d41a005ac9fd8",
+      "score": 90,
       "status": "review",
-      "title": "Community Faculty - Psychology",
-      "college": "Metropolitan State University",
+      "title": "Class A Behind-The-Wheel CDL Instructors",
+      "college": "Minnesota North College",
       "source": "MN",
-      "url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers/job/St-Paul/Community-Faculty---Psychology_JR0000005676?Institution=a7c1912089511000d545c57bc0dd0001",
+      "url": "https://minnesotanorth.edu/about-us/employment",
       "reasons": [
         {
-          "code": "weak_academic_evidence",
+          "code": "search_page_url",
           "severity": "warning",
-          "dimension": "relevance",
-          "deduction": 30,
-          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
+          "dimension": "link",
+          "deduction": 45,
+          "detail": "URL appears to be a search or careers landing page rather than a stable posting."
         },
         {
           "code": "missing_department",
@@ -3960,13 +4272,6 @@
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -4093,6 +4398,47 @@
       "notes": ""
     },
     {
+      "id": "80b8048ff98e7fd2cb4a",
+      "score": 85,
+      "status": "review",
+      "title": "Veterinary Technician Faculty",
+      "college": "Great Falls College Montana State University",
+      "source": "MT",
+      "url": "https://jobs.gfcmsu.edu/postings/2618",
+      "reasons": [
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
       "id": "011a324a582317d825e5",
       "score": 99,
       "status": "pass",
@@ -4154,13 +4500,13 @@
       "notes": ""
     },
     {
-      "id": "23f0a0b24c986d4624fc",
+      "id": "22f3b7d10aace310aa70",
       "score": 99,
       "status": "pass",
-      "title": "Assistant Professor of Practice - Pharmacy Practice",
-      "college": "North Dakota State University",
+      "title": "Adjunct Inquiries",
+      "college": "Bismarck State College",
       "source": "ND",
-      "url": "https://prd.hcm.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=2960292&PostingSeq=1",
+      "url": "https://bismarckstate.edu/employment/JobOpenings#545",
       "reasons": [
         {
           "code": "missing_department",
@@ -4168,6 +4514,13 @@
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -4255,20 +4608,34 @@
       "notes": ""
     },
     {
-      "id": "0109e8e230e010ea4286",
-      "score": 99,
+      "id": "00fd13b6800504ad11ed",
+      "score": 95,
       "status": "pass",
-      "title": "Assistant Professor, Associate Professor, Professor Adolescent Medicine",
-      "college": "Rutgers, The State University of New Jersey",
+      "title": "Postdoctoral Associate",
+      "college": "Rutgers University-New Brunswick",
       "source": "NJ",
-      "url": "https://jobs.rutgers.edu/postings/280445",
+      "url": "https://jobs.rutgers.edu/postings/285355",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -4384,20 +4751,13 @@
     },
     {
       "id": "0002e8e49876df41b99d",
-      "score": 95,
+      "score": 99,
       "status": "pass",
       "title": "Title Assistant Professor in Mechanical Engineering- Tenure Track",
       "college": "Clarkson University",
       "source": "NY",
       "url": "https://faculty-clarkson.icims.com/jobs/1589/assistant-professor-in-mechanical-engineering--tenure-track/job?hub=10&in_iframe=1",
       "reasons": [
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -4505,28 +4865,14 @@
       "notes": ""
     },
     {
-      "id": "02183d597b31de6eec04",
-      "score": 95,
+      "id": "0160102886496944e854",
+      "score": 100,
       "status": "pass",
-      "title": "Adjunct for English",
-      "college": "Oklahoma Baptist University",
+      "title": "Adjunct Faculty - English Composition I & II",
+      "college": "Tulsa Community College",
       "source": "OK",
-      "url": "https://www.okbu.edu/hr/job-forms/english-adjunct.pdf",
+      "url": "https://www.schooljobs.com/careers/tulsacc/jobs/4889805/adjunct-faculty-english-composition-i-ii",
       "reasons": [
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
         {
           "code": "missing_deadline",
           "severity": "info",
@@ -4715,20 +5061,34 @@
       "notes": ""
     },
     {
-      "id": "e2489bec29145a8608c9",
-      "score": 98,
+      "id": "d61bc87016349f0cf8bf",
+      "score": 96,
       "status": "review",
-      "title": "Professor, Nursing — Dean Nursing",
-      "college": "University of Rhode Island",
+      "title": "Assistant/Associate/Professor Operations Management",
+      "college": "Rhode Island College",
       "source": "RI",
-      "url": "https://jobs.uri.edu/postings/16884",
+      "url": "https://employment.ric.edu/postings/10980",
       "reasons": [
         {
           "code": "stale_posting_no_evergreen_signal",
           "severity": "warning",
           "dimension": "freshness",
           "deduction": 25,
-          "detail": "Posting date 2024-09-23 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "detail": "Posting date 2024-09-24 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -4789,20 +5149,34 @@
       "notes": ""
     },
     {
-      "id": "0e9c8662995020eccd0f",
-      "score": 99,
+      "id": "092675004540f05227e0",
+      "score": 95,
       "status": "pass",
-      "title": "Assistant or Associate Professor of Audiology",
-      "college": "University of South Dakota",
+      "title": "Faculty Position- History",
+      "college": "Dakota Wesleyan University",
       "source": "SD",
-      "url": "https://yourfuture.sdbor.edu/postings/50006",
+      "url": "https://dwu.hireclick.com/jb/faculty-position-history/view/277914",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -4948,6 +5322,26 @@
       "notes": ""
     },
     {
+      "id": "dbb0f6057fe6b7cb6ff3",
+      "score": 90,
+      "status": "review",
+      "title": "Chair, Department of Pharmacology",
+      "college": "UC Davis",
+      "source": "UC",
+      "url": "https://recruit.ucdavis.edu/JPF07856",
+      "reasons": [
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
       "id": "024ad59b9a92e0d77ce5",
       "score": 99,
       "status": "pass",
@@ -5023,194 +5417,6 @@
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "025f4f44a53e47ea68bc",
-      "score": 95,
-      "status": "review",
-      "title": "Assistant Professor, Associate Professor, Professor (DOQ)",
-      "college": "University of Utah",
-      "source": "UT",
-      "url": "https://utah.peopleadmin.com/postings/199584",
-      "reasons": [
-        {
-          "code": "stale_posting_no_evergreen_signal",
-          "severity": "warning",
-          "dimension": "freshness",
-          "deduction": 40,
-          "detail": "Posting date 2017-08-21 is more than 5 year(s) old with no evergreen/applicant-pool signal."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "005d86cd0d8f0c055f04",
-      "score": 100,
-      "status": "pass",
-      "title": "Postdoctoral Fellow - Gerontology, School of Social Work",
-      "college": "Virginia Commonwealth University",
-      "source": "VA",
-      "url": "https://vcujobs.com/jobs/postdoctoral-fellow-gerontology-school-of-social-work-vcu-main-campus-virginia-united-states",
-      "reasons": [],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "331f0cc5e5555753d682",
-      "score": 85,
-      "status": "review",
-      "title": "Architecture & Design Online Faculty: Various Subjects",
-      "college": "Liberty University",
-      "source": "VA",
-      "url": "https://liberty.wd5.myworkdayjobs.com/lu_job_board_faculty/job/Remote-Location/Architecture---Design-Online-Faculty--Various-Subjects_R0008964",
-      "reasons": [
-        {
-          "code": "weak_academic_evidence",
-          "severity": "warning",
-          "dimension": "relevance",
-          "deduction": 30,
-          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "01b5866d0c34d198b467",
-      "score": 98,
-      "status": "pass",
-      "title": "Clinical Academic Abdominal Radiologist (Assistant/Associate/Professor - Radiology)",
-      "college": "University of Vermont",
-      "source": "VT",
-      "url": "https://www.uvmjobs.com/postings/87031",
-      "reasons": [
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "deduction": 10,
-          "detail": "Posting date 2025-09-18 is more than 1 year(s) old with no evergreen/applicant-pool signal."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "1b7d1ced31756df0e5a9",
-      "score": 96,
-      "status": "review",
-      "title": "Assistant/Associate/Professor",
-      "college": "University of Vermont",
-      "source": "VT",
-      "url": "https://www.uvmjobs.com/postings/81424",
-      "reasons": [
-        {
-          "code": "stale_posting_no_evergreen_signal",
-          "severity": "warning",
-          "dimension": "freshness",
-          "deduction": 25,
-          "detail": "Posting date 2023-01-24 is more than 2 year(s) old with no evergreen/applicant-pool signal."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "00f07e72709d95219b17",
-      "score": 99,
-      "status": "pass",
-      "title": "Adjunct Instructor, Engineering Management",
-      "college": "Gonzaga University",
-      "source": "WA",
-      "url": "https://employment.gonzaga.edu/jobs/adjunct-instructor-engineering-management-spokane-washington-united-states",
-      "reasons": [
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "321b77c47845207606f2",
-      "score": 90,
-      "status": "review",
-      "title": "Director",
-      "college": "University of Washington",
-      "source": "WA",
-      "url": "https://ap.washington.edu/ahr/position-details?job_id=194859",
-      "reasons": [
-        {
-          "code": "weak_academic_evidence",
-          "severity": "warning",
-          "dimension": "relevance",
-          "deduction": 30,
-          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
         }
       ],
       "humanLabel": null,
