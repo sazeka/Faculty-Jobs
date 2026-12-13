@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:21:21.791Z",
+  "generatedAt": "2026-12-13T20:26:53.474Z",
   "inputs": {
     "institutions": "data/institutions-master.json",
     "rules": "data/policy-rules.json",
@@ -20,17 +20,17 @@
     "target": "degree-granting"
   },
   "totals": {
-    "eligible_universe": 3316,
-    "covered": 3017,
+    "eligible_universe": 3317,
+    "covered": 3018,
     "missing": 0,
     "excluded_policy": 299,
     "pending_review": 0,
-    "extraction_warnings": 1520
+    "extraction_warnings": 1519
   },
   "percentages": {
-    "covered": 90.98,
+    "covered": 90.99,
     "missing": 0,
-    "excluded_policy": 9.02,
+    "excluded_policy": 9.01,
     "pending_review": 0
   },
   "byState": {
@@ -377,16 +377,16 @@
       "excluded_policy": 0,
       "pending_review": 0
     },
-    "NV": {
-      "total": 11,
-      "covered": 11,
+    "Unknown": {
+      "total": 2,
+      "covered": 2,
       "missing": 0,
       "excluded_policy": 0,
       "pending_review": 0
     },
-    "Unknown": {
-      "total": 1,
-      "covered": 1,
+    "NV": {
+      "total": 11,
+      "covered": 11,
       "missing": 0,
       "excluded_policy": 0,
       "pending_review": 0
@@ -415,8 +415,8 @@
       "pending_review": 0
     },
     "Unknown": {
-      "total": 1,
-      "covered": 1,
+      "total": 2,
+      "covered": 2,
       "missing": 0,
       "excluded_policy": 0,
       "pending_review": 0
@@ -438,8 +438,8 @@
       "pending_review": 0
     },
     "Unknown": {
-      "total": 1,
-      "covered": 1,
+      "total": 2,
+      "covered": 2,
       "missing": 0,
       "excluded_policy": 0,
       "pending_review": 0
@@ -461,17 +461,17 @@
       "official_employment_page": 1645,
       "homepage_fallback": 422,
       "no_public_hiring_source": 220,
-      "unresolved": 88,
+      "unresolved": 89,
       "closed_or_out_of_scope": 32
     },
     "percentages": {
       "direct_job_board": 21.62,
       "verified_shared_system_board": 5.79,
-      "official_employment_page": 49.61,
-      "homepage_fallback": 12.73,
+      "official_employment_page": 49.59,
+      "homepage_fallback": 12.72,
       "no_public_hiring_source": 6.63,
-      "unresolved": 2.65,
-      "closed_or_out_of_scope": 0.97
+      "unresolved": 2.68,
+      "closed_or_out_of_scope": 0.96
     }
   },
   "qualityExceptions": [
@@ -8121,6 +8121,17 @@
       "reason": "Excluded (2026-08-06): the configured /academics/faculty-jobs path redirects to the generic Academics page (dead), and the institution's real \"Job Board\" only aggregates external funeral-home apprentice/licensee listings from other employers -- no discoverable CCMS-specific faculty hiring page exists."
     },
     {
+      "name": "City University of New York (CUNY)",
+      "state": null,
+      "control": null,
+      "level": null,
+      "coverage_status": "covered",
+      "coverage_quality": "unresolved",
+      "homepage_url": null,
+      "career_url": null,
+      "reason": null
+    },
+    {
       "name": "City University of Seattle",
       "state": "WA",
       "control": "private nonprofit",
@@ -8932,6 +8943,14 @@
       "career_url": "https://www.aimc.edu/"
     },
     {
+      "name": "Adams State University",
+      "state": "CO",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.adams.edu/hr/employment"
+    },
+    {
       "name": "Adelphi University",
       "state": "NY",
       "warning": "covered_zero_jobs",
@@ -9028,14 +9047,6 @@
       "career_url": "https://www.albion.edu/offices/human-resources/jobs"
     },
     {
-      "name": "Alexandria Technical & Community College",
-      "state": "MN",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers?Institution=a7c1912089511000d545ed292bdd0000"
-    },
-    {
       "name": "Alice Lloyd College",
       "state": "KY",
       "warning": "covered_zero_jobs",
@@ -9082,14 +9093,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.allencc.edu/contact/careers/opportunities"
-    },
-    {
-      "name": "Alma College",
-      "state": "MI",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.schooljobs.com/careers/alma"
     },
     {
       "name": "Alpena Community College",
@@ -9500,6 +9503,14 @@
       "career_url": "https://www.austinseminary.edu/about/employment-opportunities"
     },
     {
+      "name": "Ave Maria School of Law",
+      "state": "FL",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.avemarialaw.edu/"
+    },
+    {
       "name": "Bacone College",
       "state": "OK",
       "warning": "covered_zero_jobs",
@@ -9698,6 +9709,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.belmontcollege.edu/"
+    },
+    {
+      "name": "Bemidji State University",
+      "state": "MN",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.bemidjistate.edu/offices/human-resources/prospective-employees"
     },
     {
       "name": "Benedict College",
@@ -10396,6 +10415,14 @@
       "career_url": "https://www.carlow.edu/about/employment"
     },
     {
+      "name": "Carnegie Mellon University",
+      "state": "PA",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://cmu.wd115.myworkdayjobs.com/CMU"
+    },
+    {
       "name": "Carolina Christian College",
       "state": "NC",
       "warning": "covered_zero_jobs",
@@ -10426,14 +10453,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.carroll.edu/faculty-staff-positions"
-    },
-    {
-      "name": "Carroll University",
-      "state": "WI",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://secure4.saashr.com/ta/6153588.careers?CareersSearch"
     },
     {
       "name": "Casa Loma College-Los Angeles",
@@ -10716,6 +10735,14 @@
       "career_url": "https://www.cbu.edu/human-resources"
     },
     {
+      "name": "Christian Theological Seminary",
+      "state": "IN",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.cts.edu/careers"
+    },
+    {
       "name": "Christopher Newport University",
       "state": "VA",
       "warning": "covered_zero_jobs",
@@ -10924,14 +10951,6 @@
       "career_url": "https://www.cloud.edu/about/employment"
     },
     {
-      "name": "Clover Park Technical College",
-      "state": "WA",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.cptc.edu/careers"
-    },
-    {
       "name": "Clovis Community College",
       "state": "CA",
       "warning": "covered_zero_jobs",
@@ -10954,14 +10973,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.cccd.edu/employment/index.html"
-    },
-    {
-      "name": "Coastal Alabama Community College",
-      "state": "AL",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.schooljobs.com/careers/accs/coastal/promotionaljobs"
     },
     {
       "name": "Coastal Bend College",
@@ -11010,14 +11021,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://colby.wd5.myworkdayjobs.com/ColbyCareers"
-    },
-    {
-      "name": "Colby-Sawyer College",
-      "state": "NH",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://secure5.entertimeonline.com/ta/ColbySawyer.careers?CareersSearch=&career_portal_id=1130757&ein_id=85020931"
     },
     {
       "name": "Colgate Rochester Crozer Divinity School",
@@ -11098,14 +11101,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.csm.edu/employment"
-    },
-    {
-      "name": "College of Southern Maryland",
-      "state": "MD",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.csmd.edu/employment"
     },
     {
       "name": "College of the Albemarle",
@@ -11202,14 +11197,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.ccis.edu/careers"
-    },
-    {
-      "name": "Columbia College (SC)",
-      "state": "SC",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.columbiasc.edu/about/employment"
     },
     {
       "name": "Columbia College Chicago",
@@ -11404,6 +11391,14 @@
       "career_url": "https://recruiting2.ultipro.com/COR1036CORN/JobBoard/30d770d7-3983-4bf1-867a-479db251bad8"
     },
     {
+      "name": "Cornell University",
+      "state": "NY",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://cornell.wd1.myworkdayjobs.com/CornellPositions?jobFamilyGroup=2fce81649158445ea3f611bcbfd8a8b7&jobFamilyGroup=6a4f0b31b53b1000fe90ca34682a0000"
+    },
+    {
       "name": "Cornerstone University",
       "state": "MI",
       "warning": "covered_zero_jobs",
@@ -11466,14 +11461,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://crc.edu/careers"
-    },
-    {
-      "name": "Crown College",
-      "state": "MN",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://secure5.entertimeonline.com/ta/CBIZ20706.careers?CareersSearch"
     },
     {
       "name": "CU Anschutz",
@@ -11604,6 +11591,14 @@
       "career_url": "https://www.dakotacollege.edu/explore-dcb/employment"
     },
     {
+      "name": "Dakota County Technical College",
+      "state": "MN",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.dctc.edu/about-us/human-resources/employment-at-dctc"
+    },
+    {
       "name": "Dallas Baptist University",
       "state": "TX",
       "warning": "covered_zero_jobs",
@@ -11618,6 +11613,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://dallaschristiancollege.apscareerportal.com/jobs?locale=en-US"
+    },
+    {
+      "name": "Dallas Theological Seminary",
+      "state": "TX",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.dts.edu/employment"
     },
     {
       "name": "Davenport University",
@@ -11948,14 +11951,6 @@
       "career_url": "https://ecollege.edu/employment"
     },
     {
-      "name": "Eckerd College",
-      "state": "FL",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://eckerd.exacthire.com/"
-    },
-    {
       "name": "Ecumenical Theological Seminary",
       "state": "MI",
       "warning": "covered_zero_jobs",
@@ -12164,6 +12159,14 @@
       "career_url": "https://www.schooljobs.com/careers/everettcc"
     },
     {
+      "name": "Fairfield University",
+      "state": "CT",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://ffd.wd1.myworkdayjobs.com/EmploymentOpportunities"
+    },
+    {
       "name": "Fairleigh Dickinson University-Florham Campus",
       "state": "NJ",
       "warning": "covered_zero_jobs",
@@ -12178,6 +12181,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://jobs.fdu.edu/"
+    },
+    {
+      "name": "Faith Baptist Bible College and Theological Seminary",
+      "state": "IA",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://faith.edu/careers"
     },
     {
       "name": "Faith International University",
@@ -12364,14 +12375,6 @@
       "career_url": "https://www.framingham.edu/about-fsu/careers-fsu"
     },
     {
-      "name": "Francis Marion University",
-      "state": "SC",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.fmarion.edu/availablepositions"
-    },
-    {
       "name": "Franciscan School of Theology",
       "state": "CA",
       "warning": "covered_zero_jobs",
@@ -12442,6 +12445,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.schooljobs.com/careers/accs/gadsden"
+    },
+    {
+      "name": "Galveston College",
+      "state": "TX",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eb7db213-0a7d-4f21-8e8e-1ac6faf5d455&ccId=19000101_000001&lang=en_US"
     },
     {
       "name": "Gannon University",
@@ -12652,14 +12663,6 @@
       "career_url": "https://www.grayson.edu/employment"
     },
     {
-      "name": "Great Basin College",
-      "state": "NV",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://nshe.wd1.myworkdayjobs.com/GBC-external"
-    },
-    {
       "name": "Greenfield Community College",
       "state": "MA",
       "warning": "covered_zero_jobs",
@@ -12820,14 +12823,6 @@
       "career_url": "https://careers.kctcs.edu/jobs/search/hazard-jobs"
     },
     {
-      "name": "Heartland Community College",
-      "state": "IL",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.schooljobs.com/careers/heartland"
-    },
-    {
       "name": "Hebrew College",
       "state": "MA",
       "warning": "covered_zero_jobs",
@@ -12850,14 +12845,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://recruiting.paylocity.com/recruiting/jobs/All/727c7840-07f6-4cdf-b2dc-29819ba3b3ca/Hebrew-Union-College"
-    },
-    {
-      "name": "Helena College University of Montana",
-      "state": "MT",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://helenacollege.edu/hr/job_opp.aspx"
     },
     {
       "name": "Helene Fuld College of Nursing",
@@ -13154,14 +13141,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.iliff.edu/about/career-opportunities"
-    },
-    {
-      "name": "Illinois Central College",
-      "state": "IL",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://icc.edu/employment-opportunities"
     },
     {
       "name": "Illinois College",
@@ -13732,14 +13711,6 @@
       "career_url": "https://kish.peopleadmin.com/"
     },
     {
-      "name": "Klamath Community College",
-      "state": "OR",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.schooljobs.com/careers/klamathcc"
-    },
-    {
       "name": "Knox College",
       "state": "IL",
       "warning": "covered_zero_jobs",
@@ -13844,14 +13815,6 @@
       "career_url": "https://www.lrsc.edu/job-opportunities"
     },
     {
-      "name": "Lake Superior College",
-      "state": "MN",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers?Institution=a7c1912089511000d545d78218ff0000"
-    },
-    {
       "name": "Lake Superior State University",
       "state": "MI",
       "warning": "covered_zero_jobs",
@@ -13954,14 +13917,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.labi.edu/academics/faculty-jobs"
-    },
-    {
-      "name": "Lawrence Technological University",
-      "state": "MI",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://ltu.edu/about/human-resources/job-openings"
     },
     {
       "name": "Lawson State Community College",
@@ -14098,6 +14053,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.lindsey.edu/about-lwc/Offices-and-Services/Human-Resources/job-opportunities.cfm"
+    },
+    {
+      "name": "Linfield University",
+      "state": "OR",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.paycomonline.net/v4/ats/web.php/portal/F16D49EDEBF447BF71AEBC32D5AF6AB5/career-page"
     },
     {
       "name": "Linn-Benton Community College",
@@ -14660,6 +14623,14 @@
       "career_url": "https://www.mcdowelltech.edu/employment-opportunities"
     },
     {
+      "name": "McKendree University",
+      "state": "IL",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.schooljobs.com/careers/mckendree"
+    },
+    {
       "name": "McLennan Community College",
       "state": "TX",
       "warning": "covered_zero_jobs",
@@ -14980,20 +14951,20 @@
       "career_url": "https://www.mcad.edu/careers-at-mcad"
     },
     {
+      "name": "Minneapolis Community and Technical College",
+      "state": "MN",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://minneapolis.edu/take-action/employment"
+    },
+    {
       "name": "Minnesota State Colleges and Universities System Office",
       "state": "MN",
       "warning": "covered_zero_jobs",
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://mnsystem.peopleadmin.com/postings/search"
-    },
-    {
-      "name": "Minnesota State System",
-      "state": "MN",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers"
     },
     {
       "name": "Minot State University",
@@ -15412,6 +15383,14 @@
       "career_url": "https://nl.edu/employment/jobs"
     },
     {
+      "name": "Navajo Technical University",
+      "state": "NM",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://navajotech.isolvedhire.com/jobs"
+    },
+    {
       "name": "Naval Postgraduate School",
       "state": "CA",
       "warning": "covered_zero_jobs",
@@ -15748,6 +15727,14 @@
       "career_url": "https://www.northshore.edu/hr/employment.html"
     },
     {
+      "name": "Northcentral Technical College",
+      "state": "WI",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://ntc.wd1.myworkdayjobs.com/NTC"
+    },
+    {
       "name": "Northeast Alabama Community College",
       "state": "AL",
       "warning": "covered_zero_jobs",
@@ -15796,14 +15783,6 @@
       "career_url": "https://www.ntcc.edu/hr"
     },
     {
-      "name": "Northeast Wisconsin Technical College",
-      "state": "WI",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.nwtc.edu/about-nwtc/talent-and-culture/job-opportunities"
-    },
-    {
       "name": "Northeastern Junior College",
       "state": "CO",
       "warning": "covered_zero_jobs",
@@ -15826,14 +15805,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.nes.edu/employment"
-    },
-    {
-      "name": "Northeastern State University",
-      "state": "OK",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://nsuok.csod.com/ux/ats/careersite/4/home?c=nsuok"
     },
     {
       "name": "Northeastern Technical College",
@@ -15914,14 +15885,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://nwfsc.interviewexchange.com/static/clients/531NFM1/index.jsp"
-    },
-    {
-      "name": "Northwest Indian College",
-      "state": "WA",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.nwic.edu/about-nwic/employment"
     },
     {
       "name": "Northwest Louisiana Technical Community College",
@@ -16348,14 +16311,6 @@
       "career_url": "https://www.ozarka.edu/faculty-employment"
     },
     {
-      "name": "Pace University",
-      "state": "NY",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://secure6.saashr.com/ta/rest/ui/recruitment/companies/%7C6000630/job-requisitions"
-    },
-    {
       "name": "Pacific Northwest Christian College",
       "state": "WA",
       "warning": "covered_zero_jobs",
@@ -16402,6 +16357,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://psuca.edu/jobs-opportunities"
+    },
+    {
+      "name": "Pacific Union College",
+      "state": "CA",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.puc.edu/campus-services/human-resources/faculty-job-postings"
     },
     {
       "name": "Pacific University",
@@ -16532,6 +16495,14 @@
       "career_url": "https://www.passhe.edu/hr/index.html"
     },
     {
+      "name": "Pennsylvania State University-Penn State Altoona",
+      "state": "PA",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://psu.wd1.myworkdayjobs.com/PSU_Academic?locations=ac1efd63d810019d9b1dec32c7010c1c&timeType=b9c7a8628206010c6cedcb3aa4474a00&jobFamily=57340197317201e0b53836bfde4ae85f"
+    },
+    {
       "name": "Pennsylvania State University-Penn State Beaver",
       "state": "PA",
       "warning": "covered_zero_jobs",
@@ -16652,6 +16623,14 @@
       "career_url": "https://www.schooljobs.com/careers/peralta"
     },
     {
+      "name": "Perry Technical Institute",
+      "state": "WA",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.perrytech.edu/about/careers"
+    },
+    {
       "name": "Peru State College",
       "state": "NE",
       "warning": "covered_zero_jobs",
@@ -16724,14 +16703,6 @@
       "career_url": "https://www.pillar.edu/careers"
     },
     {
-      "name": "Pima Community College",
-      "state": "AZ",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.schooljobs.com/careers/pimacc"
-    },
-    {
       "name": "Pine Technical & Community College",
       "state": "MN",
       "warning": "covered_zero_jobs",
@@ -16754,14 +16725,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.pts.edu/employment-opportunities"
-    },
-    {
-      "name": "Plymouth State University",
-      "state": "NH",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://usnh.wd5.myworkdayjobs.com/Careers?locations=1ec6efc4979310011704b2725e0c0000"
     },
     {
       "name": "Point University",
@@ -17228,6 +17191,14 @@
       "career_url": "https://www.rsu.edu/offices-services/human-resources/employment"
     },
     {
+      "name": "Rollins College",
+      "state": "FL",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://jobs.rollins.edu/"
+    },
+    {
       "name": "Rose State College",
       "state": "OK",
       "warning": "covered_zero_jobs",
@@ -17266,22 +17237,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.governmentjobs.com/careers/bccedu"
-    },
-    {
-      "name": "Rowan College of South Jersey-Cumberland Campus",
-      "state": "NJ",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.schooljobs.com/careers/rcsjedu/promotionaljobs"
-    },
-    {
-      "name": "Rowan College of South Jersey-Gloucester Campus",
-      "state": "NJ",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://www.schooljobs.com/careers/rcsjedu"
     },
     {
       "name": "Rowan-Cabarrus Community College",
@@ -17410,6 +17365,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.sjasc.edu/employment-opportunities"
+    },
+    {
+      "name": "Saint Joseph's University - Lancaster",
+      "state": "PA",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://jobs.sju.edu/"
     },
     {
       "name": "Saint Mary-of-the-Woods College",
@@ -17572,6 +17535,14 @@
       "career_url": "https://www.deltacollege.edu/jobs-delta"
     },
     {
+      "name": "San Juan College",
+      "state": "NM",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.sanjuancollege.edu/careers"
+    },
+    {
       "name": "Sanford Burnham Prebys Medical Discovery Institute",
       "state": "CA",
       "warning": "covered_zero_jobs",
@@ -17698,6 +17669,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.shawu.edu/meet-shaw/career-opportunities"
+    },
+    {
+      "name": "Shawnee Community College",
+      "state": "IL",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.schooljobs.com/careers/shawneecc"
     },
     {
       "name": "Shelton State Community College",
@@ -18108,14 +18087,6 @@
       "career_url": "https://www.southernwv.edu/facultystaff/human-resources"
     },
     {
-      "name": "Southwest Baptist University",
-      "state": "MO",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://secure5.entertimeonline.com/ta/CBIZ20575.careers?CareersSearch="
-    },
-    {
       "name": "Southwest College for the Deaf",
       "state": "TX",
       "warning": "covered_zero_jobs",
@@ -18298,6 +18269,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://sc4.edu/about/careers-at-sc4"
+    },
+    {
+      "name": "St Cloud Technical and Community College",
+      "state": "MN",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://sctcc.edu/employment-opportunities"
     },
     {
       "name": "St Luke's College",
@@ -18506,6 +18485,14 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.stonehill.edu/offices-and-services/human-resources/careers-at-stonehill"
+    },
+    {
+      "name": "Sullivan County Community College",
+      "state": "NY",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://sunysullivan.isolvedhire.com/"
     },
     {
       "name": "Summit Christian College",
@@ -19106,14 +19093,6 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.tiu.edu/law"
-    },
-    {
-      "name": "Trinity University",
-      "state": "TX",
-      "warning": "covered_zero_jobs",
-      "last_seen_job_count": 0,
-      "job_presence_status": "no_jobs_found",
-      "career_url": "https://trinity.wd1.myworkdayjobs.com/Trinity_University"
     },
     {
       "name": "Tulane University of Louisiana",
@@ -19980,6 +19959,14 @@
       "career_url": "https://ap.washington.edu/ahr/academic-jobs"
     },
     {
+      "name": "University of Wisconsin-Parkside",
+      "state": "WI",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives?Institution=5adf054562b610142325bf73eae20000"
+    },
+    {
       "name": "University of Wisconsin-System Administration",
       "state": "WI",
       "warning": "covered_zero_jobs",
@@ -20042,6 +20029,22 @@
       "last_seen_job_count": 0,
       "job_presence_status": "no_jobs_found",
       "career_url": "https://www.ursuline.edu/inside-ursuline/employment/overview"
+    },
+    {
+      "name": "Utah State University",
+      "state": "UT",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://careers-usu.icims.com/jobs/search?ss=1"
+    },
+    {
+      "name": "Utica University",
+      "state": "NY",
+      "warning": "covered_zero_jobs",
+      "last_seen_job_count": 0,
+      "job_presence_status": "no_jobs_found",
+      "career_url": "https://www.utica.edu/hr/employment.cfm"
     },
     {
       "name": "Valencia College",
