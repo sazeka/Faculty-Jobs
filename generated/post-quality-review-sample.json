@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:18:54.425Z",
+  "generatedAt": "2026-12-23T12:53:20.556Z",
   "qualityVersion": 1,
   "sampleSize": 200,
   "instructions": "Set humanLabel to valid or invalid, add optional notes, then copy confirmed labels into data/post-quality-human-labels.json.",
@@ -334,14 +334,33 @@
       "notes": ""
     },
     {
-      "id": "00d70103dbc2c5f4159f",
-      "score": 95,
+      "id": "01ac334e806e9c5716ab",
+      "score": 100,
       "status": "pass",
-      "title": "Assistant or Associate Professor, Heat Transfer and Fluid Mechanics, Mechanical Engineering",
-      "college": "Colorado School of Mines",
+      "title": "Adjunct Faculty, Fritz Knoebel School of Hospitality Management",
+      "college": "University of Denver",
       "source": "CO",
-      "url": "https://mines.wd1.myworkdayjobs.com/Mines_Careers/job/Colorado/ASSISTANT-OR-ASSOCIATE-PROFESSOR--HEAT-TRANSFER-AND-FLUID-MECHANICS--MECHANICAL-ENGINEERING_JR110346-1",
+      "url": "https://jobs.du.edu/jobs/adjunct-faculty-fritz-knoebel-school-of-hospitality-management-denver-co-colorado-united-states",
+      "reasons": [],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
+      "id": "56cf04b99155f7c69a70",
+      "score": 85,
+      "status": "review",
+      "title": "Biological Sciences Faculty (Molecular & Cellular Biology)",
+      "college": "Colorado Mountain College",
+      "source": "CO",
+      "url": "https://wd5.myworkdaysite.com/recruiting/coloradomtn/ColoradoMountainCollege/job/Leadville-CO/Biological-Sciences-Faculty--Molecular---Cellular-Biology-_JR101503-1",
       "reasons": [
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
         {
           "code": "missing_description",
           "severity": "info",
@@ -415,20 +434,34 @@
       "notes": ""
     },
     {
-      "id": "03a7d548ac279febbf73",
-      "score": 99,
+      "id": "01ab0131559c31ff6df4",
+      "score": 95,
       "status": "pass",
-      "title": "Clinical/Applied Healthcare Facility Design Assistant Professor (2027 2028)",
-      "college": "University of Hartford",
+      "title": "Assistant Teaching Professor, Modern Languages and Literatures",
+      "college": "Fairfield University",
       "source": "CT",
-      "url": "https://hartford.peopleadmin.com/postings/8092",
+      "url": "https://ffd.wd1.myworkdayjobs.com/EmploymentOpportunities/job/Fairfield-CT/Assistant-Teaching-Professor--Modern-Languages-and-Literatures_JR0003582",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -934,13 +967,13 @@
       "notes": ""
     },
     {
-      "id": "f77d874fe65b8840cd67",
+      "id": "3eadffa39543fbdee34d",
       "score": 64,
       "status": "quarantine",
-      "title": "English as a Second Language Instructor",
+      "title": "Driver’s Education Instructor",
       "college": "Kansas City Kansas Community College",
       "source": "KS",
-      "url": "https://kckcc.applicantstack.com/x/detail/a2s0rr36bv4z",
+      "url": "https://kckcc.applicantstack.com/x/detail/a2s0rr3s3fmz",
       "reasons": [
         {
           "code": "source_labeled_staff_role",
@@ -1057,20 +1090,13 @@
     },
     {
       "id": "01efc2c146365179df6e",
-      "score": 99,
+      "score": 100,
       "status": "pass",
       "title": "Adjunct Faculty - CDL",
       "college": "Baton Rouge Community College",
       "source": "LA",
       "url": "https://careers.lctcs.edu/jobs/495306/adjunct-faculty-cdl",
       "reasons": [
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
         {
           "code": "missing_deadline",
           "severity": "info",
@@ -1137,13 +1163,13 @@
       "notes": ""
     },
     {
-      "id": "401cc401de924693e189",
+      "id": "60213a245ab4be9af251",
       "score": 85,
       "status": "review",
-      "title": "Anatomy & Physiology Faculty Member",
-      "college": "Holyoke Community College",
+      "title": "Peura Professorship | Biomedical Engineering",
+      "college": "Worcester Polytechnic Institute",
       "source": "MA",
-      "url": "https://www.schooljobs.com/careers/holyokeedu/jobs/5491694/anatomy-physiology-faculty-member",
+      "url": "https://wpi.wd5.myworkdayjobs.com/WPI_External_Career_Site/job/Worcester/Peura-Professorship---Biomedical-Engineering_R0003781",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -1344,13 +1370,13 @@
       "notes": ""
     },
     {
-      "id": "06fbda6a29edbcd3692c",
+      "id": "068b7d00145868b1ff05",
       "score": 85,
       "status": "review",
-      "title": "Community Faculty - Social Science",
-      "college": "Minneapolis Community and Technical College",
+      "title": "Community Faculty - Communication",
+      "college": "Dakota County Technical College",
       "source": "MN",
-      "url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers/job/St-Paul/Community-Faculty---Social-Science_JR0000005742",
+      "url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers/job/St-Paul/Community-Faculty---Communication_JR0000005741",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -1614,13 +1640,13 @@
       "notes": ""
     },
     {
-      "id": "578fb196046a740d7f0b",
+      "id": "458bcfd7fe0e3e799ebd",
       "score": 85,
       "status": "review",
-      "title": "New Faculty Orientation",
-      "college": "Union Adventist University",
+      "title": "DPT Faculty",
+      "college": "College of Saint Mary",
       "source": "NE",
-      "url": "https://ugroups.ucollege.edu/rsvp?id=1926827",
+      "url": "https://www.csm.edu/wp-content/uploads/2026/09/DPT-Faculty-9-2026.pdf",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -1702,20 +1728,34 @@
       "notes": ""
     },
     {
-      "id": "00fd13b6800504ad11ed",
-      "score": 99,
+      "id": "008cb8b921942682f451",
+      "score": 95,
       "status": "pass",
-      "title": "Postdoctoral Associate",
-      "college": "Rutgers University-New Brunswick",
+      "title": "Adjunct Faculty, Biology-Anatomy and Physiology",
+      "college": "Mercer County Community College",
       "source": "NJ",
-      "url": "https://jobs.rutgers.edu/postings/285355",
+      "url": "https://www.schooljobs.com/careers/mcccedu/jobs/4074609/adjunct-faculty-biology-anatomy-and-physiology",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -2402,13 +2442,13 @@
       "notes": ""
     },
     {
-      "id": "03bca64ebec7b733db7c",
-      "score": 85,
+      "id": "8e0bb5b8ffb5d713286e",
+      "score": 90,
       "status": "review",
-      "title": "UCSF Fresno & Inspire Health – Gastroenterology Faculty Opportunity",
-      "college": "UC San Francisco",
+      "title": "Chair, Department of Nuclear Medicine and Theranostics",
+      "college": "UCLA",
       "source": "UC",
-      "url": "https://aprecruit.ucsf.edu/JPF06367",
+      "url": "https://recruit.apo.ucla.edu/JPF11507",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -2416,27 +2456,6 @@
           "dimension": "relevance",
           "deduction": 30,
           "detail": "No strong academic appointment signal appears in the title or normalized metadata."
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -2470,55 +2489,14 @@
       "notes": ""
     },
     {
-      "id": "0065ba0031debcffeeee",
+      "id": "00f3a62f6d5d625cadb3",
       "score": 95,
       "status": "pass",
-      "title": "Assistant Professor of Information Technology",
-      "college": "Middle Georgia State University",
+      "title": "Lecturer of Civil Engineering",
+      "college": "Kennesaw State University",
       "source": "USG",
-      "url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=304219&PostingSeq=1",
+      "url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=306696&PostingSeq=1",
       "reasons": [
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "b131365f175c92f7699e",
-      "score": 85,
-      "status": "review",
-      "title": "Student Assistant - Faculty Center - Digital Accessibility Assistant (Spring 2027)",
-      "college": "Georgia Southern University",
-      "source": "USG",
-      "url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=306560&PostingSeq=1",
-      "reasons": [
-        {
-          "code": "weak_academic_evidence",
-          "severity": "warning",
-          "dimension": "relevance",
-          "deduction": 30,
-          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
-        },
         {
           "code": "missing_description",
           "severity": "info",
@@ -2604,14 +2582,21 @@
       "notes": ""
     },
     {
-      "id": "0171bac6034c6f263ab1",
-      "score": 99,
+      "id": "0164e3f47c84ed275812",
+      "score": 95,
       "status": "pass",
-      "title": "Pediatric Pulmonology Position (Assistant/Associate/Professor)",
+      "title": "Orthopaedic Hand Surgeon, Assistant, Associate, Professor",
       "college": "University of Vermont",
       "source": "VT",
-      "url": "https://www.uvmjobs.com/postings/89417",
+      "url": "https://www.uvmjobs.com/postings/89471",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -3114,14 +3099,70 @@
       "notes": ""
     },
     {
-      "id": "01ac334e806e9c5716ab",
-      "score": 100,
+      "id": "0561917943aed7168cd7",
+      "score": 99,
       "status": "pass",
-      "title": "Adjunct Faculty, Fritz Knoebel School of Hospitality Management",
-      "college": "University of Denver",
+      "title": "Visiting Lecturer in Voice",
+      "college": "Colorado State University Pueblo",
       "source": "CO",
-      "url": "https://jobs.du.edu/jobs/adjunct-faculty-fritz-knoebel-school-of-hospitality-management-denver-co-colorado-united-states",
-      "reasons": [],
+      "url": "https://csusystem.wd12.myworkdayjobs.com/pueblo_careers/job/Pueblo-CO/Visiting-Lecturer-in-Voice_R2026108905",
+      "reasons": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
+      "id": "5a9e9d6bd8e398e82341",
+      "score": 85,
+      "status": "review",
+      "title": "Physical Science Faculty (Physics)",
+      "college": "Colorado Mountain College",
+      "source": "CO",
+      "url": "https://wd5.myworkdaysite.com/recruiting/coloradomtn/ColoradoMountainCollege/job/Glenwood-Springs-CO-Central-Services/Physical-Science-Faculty--Physics-_JR101504-1",
+      "reasons": [
+        {
+          "code": "weak_academic_evidence",
+          "severity": "warning",
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
+        }
+      ],
       "humanLabel": null,
       "notes": ""
     },
@@ -3173,14 +3214,22 @@
       "notes": ""
     },
     {
-      "id": "06b2bd447a44d368f1b4",
-      "score": 100,
+      "id": "03a7d548ac279febbf73",
+      "score": 99,
       "status": "pass",
-      "title": "Full-Time Faculty: School of Medicine",
-      "college": "Quinnipiac University",
+      "title": "Clinical/Applied Healthcare Facility Design Assistant Professor (2027 2028)",
+      "college": "University of Hartford",
       "source": "CT",
-      "url": "https://career.qu.edu/jobs/full-time-faculty-school-of-medicine-north-haven-north-haven-ct-united-states",
-      "reasons": [],
+      "url": "https://hartford.peopleadmin.com/postings/8092",
+      "reasons": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        }
+      ],
       "humanLabel": null,
       "notes": ""
     },
@@ -3671,14 +3720,41 @@
       "notes": ""
     },
     {
-      "id": "00462961b2f67028f9c1",
+      "id": "011037349d660c8d0656",
       "score": 99,
       "status": "pass",
-      "title": "Instructor of Respiratory Care",
-      "college": "Labette Community College",
+      "title": "Adult Education Instructor – ELA Seward County Community College Your future, our legacy Liberal, KS Full Time Posted on",
+      "college": "Seward County Community College",
       "source": "KS",
-      "url": "https://www.labette.edu/hr/jobs/Instructor-of-Respiratory-Care.html",
+      "url": "https://sccc.edu/job/seward-county-community-college-liberal-ks-full-time-adult-education-instructor-ela",
       "reasons": [
+        {
+          "code": "missing_department",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 10,
+          "detail": "Department is missing or does not look like a valid department name."
+        }
+      ],
+      "humanLabel": null,
+      "notes": ""
+    },
+    {
+      "id": "f77d874fe65b8840cd67",
+      "score": 64,
+      "status": "quarantine",
+      "title": "English as a Second Language Instructor",
+      "college": "Kansas City Kansas Community College",
+      "source": "KS",
+      "url": "https://kckcc.applicantstack.com/x/detail/a2s0rr36bv4z",
+      "reasons": [
+        {
+          "code": "source_labeled_staff_role",
+          "severity": "error",
+          "dimension": "relevance",
+          "deduction": 100,
+          "detail": "The source labels this opening as full-time staff rather than faculty."
+        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -3860,27 +3936,20 @@
       "notes": ""
     },
     {
-      "id": "5fdd4d3179c5b90e6a5a",
-      "score": 85,
+      "id": "822e3b04c52611d0edf0",
+      "score": 90,
       "status": "review",
-      "title": "Accounting Faculty Member",
-      "college": "Holyoke Community College",
+      "title": "Visiting Assistant Professor of Academic Excellence, Bar Examination Preparation Program",
+      "college": "New England Law-Boston",
       "source": "MA",
-      "url": "https://www.schooljobs.com/careers/holyokeedu/jobs/5473596/accounting-faculty-member",
+      "url": "https://www.nesl.edu/careers",
       "reasons": [
         {
-          "code": "weak_academic_evidence",
+          "code": "search_page_url",
           "severity": "warning",
-          "dimension": "relevance",
-          "deduction": 30,
-          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
-        },
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
+          "dimension": "link",
+          "deduction": 45,
+          "detail": "URL appears to be a search or careers landing page rather than a stable posting."
         },
         {
           "code": "missing_department",
@@ -4048,13 +4117,13 @@
       "notes": ""
     },
     {
-      "id": "13e92f93cac146433564",
+      "id": "0dad724cf479c6aff372",
       "score": 85,
       "status": "review",
-      "title": "Nursing, AD Faculty",
-      "college": "Bemidji State University",
+      "title": "Community Faculty - Individualized and Interdisciplinary Study",
+      "college": "Dakota County Technical College",
       "source": "MN",
-      "url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers/job/Fergus-Falls/Nursing--AD-Faculty_JR0000006107",
+      "url": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers/job/St-Paul/Community-Faculty---Individualized-and-Interdisciplinary-Study_JR0000005751",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -4263,13 +4332,13 @@
       "notes": ""
     },
     {
-      "id": "0a6d7351ba279b08db1e",
+      "id": "22f3b7d10aace310aa70",
       "score": 99,
       "status": "pass",
-      "title": "Assistant Professor, Tenure Track, Chemistry",
-      "college": "University of North Dakota",
+      "title": "Adjunct Inquiries",
+      "college": "Bismarck State College",
       "source": "ND",
-      "url": "https://careers.und.edu/jobs/assistant-professor-tenure-track-chemistry-grand-forks-north-dakota-united-states",
+      "url": "https://bismarckstate.edu/employment/JobOpenings#545",
       "reasons": [
         {
           "code": "missing_department",
@@ -4277,6 +4346,13 @@
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -4317,20 +4393,27 @@
       "notes": ""
     },
     {
-      "id": "faa044869f258303a52d",
-      "score": 97,
+      "id": "578fb196046a740d7f0b",
+      "score": 85,
       "status": "review",
-      "title": "Adjunct Faculty – Agribusiness Department",
-      "college": "Doane University",
+      "title": "New Faculty Orientation",
+      "college": "Union Adventist University",
       "source": "NE",
-      "url": "https://doane.peopleadmin.com/postings/2838",
+      "url": "https://ugroups.ucollege.edu/rsvp?id=1926827",
       "reasons": [
         {
-          "code": "stale_posting_no_evergreen_signal",
+          "code": "weak_academic_evidence",
           "severity": "warning",
-          "dimension": "freshness",
-          "deduction": 25,
-          "detail": "Posting date 2024-07-09 is more than 2 year(s) old with no evergreen/applicant-pool signal."
+          "dimension": "relevance",
+          "deduction": 30,
+          "detail": "No strong academic appointment signal appears in the title or normalized metadata."
+        },
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
         },
         {
           "code": "missing_department",
@@ -4338,6 +4421,13 @@
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -4391,20 +4481,34 @@
       "notes": ""
     },
     {
-      "id": "0109e8e230e010ea4286",
-      "score": 99,
+      "id": "00ab695c55a39382788e",
+      "score": 95,
       "status": "pass",
-      "title": "Assistant Professor, Associate Professor, Professor Adolescent Medicine",
-      "college": "Rutgers, The State University of New Jersey",
+      "title": "Assistant Teaching Professor, Korean",
+      "college": "Montclair State University",
       "source": "NJ",
-      "url": "https://jobs.rutgers.edu/postings/280445",
+      "url": "https://montclair.wd1.myworkdayjobs.com/JobOpportunities/job/Montclair-NJ/Assistant-Teaching-Professor--Specialization--Korean_R1005148?jobFamilyGroup=0c89f3515631109bdddc974975dae955",
       "reasons": [
+        {
+          "code": "missing_description",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 35,
+          "detail": "Description is missing."
+        },
         {
           "code": "missing_department",
           "severity": "info",
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
+        },
+        {
+          "code": "missing_deadline",
+          "severity": "info",
+          "dimension": "completeness",
+          "deduction": 5,
+          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
@@ -4857,21 +4961,14 @@
       "notes": ""
     },
     {
-      "id": "021d9ed84bbacbbb52a6",
-      "score": 95,
+      "id": "024ff79830f2f3b2fb31",
+      "score": 99,
       "status": "pass",
-      "title": "CDL Instructor - WED",
-      "college": "York Technical College",
+      "title": "Assistant Professor, Mass Communication-Public Relations and Advertising",
+      "college": "Winthrop University",
       "source": "SC",
-      "url": "https://www.governmentjobs.com/careers/sc/yorktech/jobs/5573605/cdl-instructor-wed",
+      "url": "https://winthrop.peopleadmin.com/postings/23539",
       "reasons": [
-        {
-          "code": "missing_description",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 35,
-          "detail": "Description is missing."
-        },
         {
           "code": "missing_department",
           "severity": "info",
@@ -5099,13 +5196,13 @@
       "notes": ""
     },
     {
-      "id": "52983e3a72c244d31da5",
-      "score": 85,
+      "id": "9c098ef8028b7ffbb2b8",
+      "score": 86,
       "status": "review",
-      "title": "UCSF Fresno & Inspire Health – Infectious Disease Faculty Position",
+      "title": "Department of Laboratory Medicine/Microbiology Faculty Position at the San Francisco VA Health Care System",
       "college": "UC San Francisco",
       "source": "UC",
-      "url": "https://aprecruit.ucsf.edu/JPF06368",
+      "url": "https://aprecruit.ucsf.edu/JPF06363",
       "reasons": [
         {
           "code": "weak_academic_evidence",
@@ -5120,13 +5217,6 @@
           "dimension": "completeness",
           "deduction": 35,
           "detail": "Description is missing."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
         },
         {
           "code": "missing_deadline",
@@ -5167,13 +5257,13 @@
       "notes": ""
     },
     {
-      "id": "01271135000b169e231f",
+      "id": "015f83aa0bd0833a6b0b",
       "score": 95,
       "status": "pass",
-      "title": "Lecturer of Environmental Science",
+      "title": "Lecturer of Biology",
       "college": "Kennesaw State University",
       "source": "USG",
-      "url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=303968&PostingSeq=1",
+      "url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=304671&PostingSeq=1",
       "reasons": [
         {
           "code": "missing_description",
@@ -5242,52 +5332,6 @@
           "dimension": "completeness",
           "deduction": 10,
           "detail": "Department is missing or does not look like a valid department name."
-        }
-      ],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "005d86cd0d8f0c055f04",
-      "score": 100,
-      "status": "pass",
-      "title": "Postdoctoral Fellow - Gerontology, School of Social Work",
-      "college": "Virginia Commonwealth University",
-      "source": "VA",
-      "url": "https://vcujobs.com/jobs/postdoctoral-fellow-gerontology-school-of-social-work-vcu-main-campus-virginia-united-states",
-      "reasons": [],
-      "humanLabel": null,
-      "notes": ""
-    },
-    {
-      "id": "01b5866d0c34d198b467",
-      "score": 98,
-      "status": "pass",
-      "title": "Clinical Academic Abdominal Radiologist (Assistant/Associate/Professor - Radiology)",
-      "college": "University of Vermont",
-      "source": "VT",
-      "url": "https://www.uvmjobs.com/postings/87031",
-      "reasons": [
-        {
-          "code": "aging_posting_no_evergreen_signal",
-          "severity": "info",
-          "dimension": "freshness",
-          "deduction": 10,
-          "detail": "Posting date 2025-09-18 is more than 1 year(s) old with no evergreen/applicant-pool signal."
-        },
-        {
-          "code": "missing_department",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 10,
-          "detail": "Department is missing or does not look like a valid department name."
-        },
-        {
-          "code": "missing_deadline",
-          "severity": "info",
-          "dimension": "completeness",
-          "deduction": 5,
-          "detail": "Deadline is not provided."
         }
       ],
       "humanLabel": null,
