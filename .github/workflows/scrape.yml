@@ -94,6 +94,7 @@ jobs:
       - name: Rebuild web data chunks from updated jobs.json
         run: |
           node scripts/sync-web-data-files.js
+         rm -rf docs/data/chunks public/data/chunks
           cp -R web-vue/public/data/. docs/data/
           cp -R web-vue/public/data/. public/data/
           node scripts/generate-sitemap.js
